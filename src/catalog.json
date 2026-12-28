@@ -1872,6 +1872,44 @@
    "blurb": "Hover and focus hint above any child."
   },
   {
+   "name": "Breadboard",
+   "file": "breadboard.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "rows",
+     "def": "5",
+     "required": false
+    },
+    {
+     "name": "cols",
+     "def": "10",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "CircuitBoard",
+   "file": "circuitboard.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "Compass",
    "file": "esoteric.jsx",
    "group": "Curious",
@@ -1955,6 +1993,39 @@
    "blurb": "Turnable rotary knob. Drag up or down, or use the arrow keys."
   },
   {
+   "name": "LadderLogic",
+   "file": "ladder.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "rungs",
+     "def": "LADDER_RUNGS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "LogicGates",
+   "file": "logicgates.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "Odometer",
    "file": "esoteric.jsx",
    "group": "Curious",
@@ -2023,6 +2094,20 @@
    "blurb": "Sockets you connect with patch cables."
   },
   {
+   "name": "PipeNetwork",
+   "file": "pipenetwork.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "RouteBay",
    "file": "routebay.jsx",
    "group": "Curious",
@@ -2084,6 +2169,30 @@
    ],
    "rest": false,
    "blurb": "Animated bar spectrum display."
+  },
+  {
+   "name": "StateMachine",
+   "file": "statemachine.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "states",
+     "def": "SM_STATES",
+     "required": false
+    },
+    {
+     "name": "transitions",
+     "def": "SM_TRANSITIONS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "Breadcrumb",
@@ -6066,6 +6175,12 @@
    "blurb": "Sample kanban columns."
   },
   {
+   "name": "LADDER_RUNGS",
+   "file": "ladder.jsx",
+   "group": "Curious",
+   "blurb": ""
+  },
+  {
    "name": "LINE_LABELS",
    "file": "charts.jsx",
    "group": "Charts",
@@ -6249,6 +6364,18 @@
    "name": "SHIMMER_TEXT",
    "file": "shimmer.jsx",
    "group": "Motion",
+   "blurb": ""
+  },
+  {
+   "name": "SM_STATES",
+   "file": "statemachine.jsx",
+   "group": "Curious",
+   "blurb": ""
+  },
+  {
+   "name": "SM_TRANSITIONS",
+   "file": "statemachine.jsx",
+   "group": "Curious",
    "blurb": ""
   },
   {

@@ -241,6 +241,15 @@ import {
   Kaleidoscope,
   FractalTree,
   AudioBars,
+  LadderLogic,
+  LADDER_RUNGS,
+  LogicGates,
+  StateMachine,
+  SM_STATES,
+  SM_TRANSITIONS,
+  CircuitBoard,
+  PipeNetwork,
+  Breadboard,
 } from './lib/index.js'
 import {
   Plus,
@@ -612,7 +621,13 @@ function Demo() {
             ['91', 'Kaleido', 'kaleido'],
             ['92', 'Fractal', 'fractal'],
             ['93', 'Audiobars', 'audiobars'],
-            ['94', 'Docs', 'docs'],
+            ['95', 'Ladder', 'ladder'],
+            ['96', 'Gates', 'gates'],
+            ['97', 'Statem', 'statem'],
+            ['98', 'Circuit', 'circuit'],
+            ['99', 'Pipes', 'pipes'],
+            ['100', 'Bread', 'bread'],
+            ['101', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -3391,8 +3406,92 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="ladder"
+          index="95"
+          title="Ladder"
+          note="Ladder logic with rungs and coils."
+        >
+          <Card className="span6">
+            <CardHead title="Ladder logic" />
+            <CardBody>
+              <LadderLogic />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="gates"
+          index="96"
+          title="Gates"
+          note="Logic gates with live inputs."
+        >
+          <Card className="span3">
+            <CardHead title="Logic gates" />
+            <CardBody>
+              <LogicGates />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="statem"
+          index="97"
+          title="Statem"
+          note="A state machine."
+        >
+          <Card className="span3">
+            <CardHead title="State machine" />
+            <CardBody>
+              <StateMachine />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="circuit"
+          index="98"
+          title="Circuit"
+          note="A circuit board."
+        >
+          <Card className="span6">
+            <CardHead title="Circuit board" />
+            <CardBody>
+              <CircuitBoard />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="pipes"
+          index="99"
+          title="Pipes"
+          note="A pipe network with a valve."
+        >
+          <Card className="span6">
+            <CardHead title="Pipe network" />
+            <CardBody>
+              <PipeNetwork />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="bread"
+          index="100"
+          title="Bread"
+          note="A breadboard grid."
+        >
+          <Card className="span3">
+            <CardHead title="Breadboard" />
+            <CardBody>
+              <Breadboard />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="94"
+          index="101"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

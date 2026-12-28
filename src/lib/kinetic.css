@@ -13398,3 +13398,157 @@ textarea.k-input {
   0%, 100% { height: 20%; }
   50% { height: 100%; }
 }
+
+/* ---------- ladder ---------- */
+.k-ladder {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.k-ladder__rung {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.k-ladder__rail {
+  width: 3px;
+  height: 28px;
+  background: var(--k-ink-faint);
+  border-radius: 2px;
+}
+.k-ladder__contacts { display: flex; gap: 6px; flex: 1; }
+.k-ladder__contact {
+  padding: 4px 8px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  font-size: var(--k-fs-xs);
+  font-family: var(--k-mono);
+}
+.k-ladder__coil {
+  padding: 4px 8px;
+  border: 1px solid var(--k-accent);
+  border-radius: var(--k-r);
+  background: var(--k-accent-soft);
+  color: var(--k-accent-deep);
+  font-size: var(--k-fs-xs);
+  font-family: var(--k-mono);
+}
+.k-ladder__toggle {
+  padding: 6px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: pointer;
+  font-size: var(--k-fs-sm);
+  align-self: flex-start;
+}
+
+/* ---------- gates ---------- */
+.k-gates {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.k-gates__inputs { display: flex; gap: 8px; }
+.k-gates__inputs button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: pointer;
+  font-size: var(--k-fs-sm);
+  font-weight: 600;
+}
+.k-gates__inputs button[data-on] { background: var(--k-accent); color: var(--k-on-accent); border-color: var(--k-accent); }
+.k-gates__outputs { display: flex; gap: 12px; font-size: var(--k-fs-sm); font-family: var(--k-mono); }
+
+/* ---------- state machine ---------- */
+.k-sm {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.k-sm__states { display: flex; gap: 6px; }
+.k-sm__state {
+  padding: 4px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  font-size: var(--k-fs-sm);
+}
+.k-sm__state[data-active] { background: var(--k-accent); color: var(--k-on-accent); border-color: var(--k-accent); }
+.k-sm__btn {
+  padding: 6px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: pointer;
+  font-size: var(--k-fs-sm);
+  align-self: flex-start;
+}
+
+/* ---------- circuit ---------- */
+.k-circuit {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 8px;
+}
+.k-circuit__svg { width: 100%; height: 120px; }
+.k-circuit__trace { fill: none; stroke: var(--k-accent); stroke-width: 2; }
+.k-circuit__pad { fill: var(--k-accent); }
+.k-circuit__chip { fill: var(--k-ink); stroke: var(--k-line); }
+
+/* ---------- pipes ---------- */
+.k-pipes {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+.k-pipes__diagram { display: flex; align-items: center; gap: 8px; }
+.k-pipes__pipe { width: 60px; height: 6px; background: var(--k-ink-soft); border-radius: 3px; }
+.k-pipes__valve {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--k-surface);
+  border: 2px solid var(--k-line);
+  cursor: pointer;
+}
+.k-pipes__valve[data-open] { background: var(--k-accent); border-color: var(--k-accent); }
+.k-pipes__label { font-size: var(--k-fs-sm); }
+
+/* ---------- breadboard ---------- */
+.k-bread {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 12px;
+}
+.k-bread__grid { display: grid; gap: 6px; }
+.k-bread__hole {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--k-ink-faint);
+  justify-self: center;
+}

@@ -110,6 +110,12 @@ const GROUPS = {
   'kaleidoscope.jsx': 'Canvas',
   'fractaltree.jsx': 'Canvas',
   'audiobars.jsx': 'Media',
+  'ladder.jsx': 'Curious',
+  'logicgates.jsx': 'Curious',
+  'statemachine.jsx': 'Curious',
+  'circuitboard.jsx': 'Curious',
+  'pipenetwork.jsx': 'Curious',
+  'breadboard.jsx': 'Curious',
 }
 
 let notes = {}
