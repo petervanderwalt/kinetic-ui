@@ -89,6 +89,30 @@
   color: var(--k-on-accent);
 }
 
+/* Overlays render in a portal on <body>, outside .k-scope.
+   Give them the same type so they follow the theme font. */
+.k-cmd,
+.k-modal,
+.k-drawer,
+.k-pop__panel,
+.k-menu__panel,
+.k-datepick__pop {
+  font-family: var(--k-font);
+  font-size: var(--k-fs);
+  line-height: var(--k-lh);
+  color: var(--k-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.k-cmd *,
+.k-modal *,
+.k-drawer *,
+.k-pop__panel *,
+.k-menu__panel *,
+.k-datepick__pop * {
+  box-sizing: border-box;
+}
+
 /* screen-reader only text */
 .k-sr {
   position: absolute;
