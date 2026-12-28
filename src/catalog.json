@@ -1,0 +1,4647 @@
+{
+ "components": [
+  {
+   "name": "CommentPins",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "props": [
+    {
+     "name": "threads",
+     "def": "COMMENT_THREADS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Pinned comments on a board. Click a pin to open its thread, then reply or resolve it."
+  },
+  {
+   "name": "Kanban",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "props": [
+    {
+     "name": "columns",
+     "def": "KANBAN_COLUMNS",
+     "required": false
+    },
+    {
+     "name": "cards",
+     "def": "KANBAN_CARDS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Columns of cards you drag across. Each column shows its count and has a quick-add field."
+  },
+  {
+   "name": "OrbitCloud",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "props": [
+    {
+     "name": "tags",
+     "def": "ORBIT_TAGS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Tags on a slow orbit. Hover to hold the ring and click a tag to pick it."
+  },
+  {
+   "name": "Presence",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "props": [
+    {
+     "name": "people",
+     "def": "PRESENCE_PEOPLE",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Named cursors that drift over a board to show who is online."
+  },
+  {
+   "name": "StickerWall",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "props": [
+    {
+     "name": "stickers",
+     "def": "STICKERS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Stickers you drag around. Double-click one to turn it."
+  },
+  {
+   "name": "DrawToolbar",
+   "file": "draw.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "value",
+     "def": "'select'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "items",
+     "def": "DRAW_TOOLS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Vertical rail of drawing tools: select, rectangle, ellipse, line, pen, text and hand."
+  },
+  {
+   "name": "LayerStack",
+   "file": "canvas3d.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "layers",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Stack of layers with a selectable active row."
+  },
+  {
+   "name": "PaletteStrip",
+   "file": "draw.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "colors",
+     "def": "DRAW_PALETTE",
+     "required": false
+    },
+    {
+     "name": "fill",
+     "def": "'#4f46e5'",
+     "required": false
+    },
+    {
+     "name": "stroke",
+     "def": "'#15171c'",
+     "required": false
+    },
+    {
+     "name": "onFill",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onStroke",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Swatches for fill and stroke color with an active marker."
+  },
+  {
+   "name": "Ruler",
+   "file": "draw.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "length",
+     "def": "640",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Horizontal pixel ruler with tick marks and labels."
+  },
+  {
+   "name": "Scene3D",
+   "file": "canvas3d.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "kind",
+     "def": "'ico'",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Scene'",
+     "required": false
+    },
+    {
+     "name": "meta",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "height",
+     "def": "250",
+     "required": false
+    },
+    {
+     "name": "speed",
+     "def": "0.24",
+     "required": false
+    },
+    {
+     "name": "zoom",
+     "def": "1",
+     "required": false
+    },
+    {
+     "name": "onZoom",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "style",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Small 3D canvas scene. Drag to turn the shape and use the wheel to zoom."
+  },
+  {
+   "name": "ToolOptionsBar",
+   "file": "draw.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "tool",
+     "def": "'rect'",
+     "required": false
+    },
+    {
+     "name": "fill",
+     "def": "'#4f46e5'",
+     "required": false
+    },
+    {
+     "name": "stroke",
+     "def": "'#15171c'",
+     "required": false
+    },
+    {
+     "name": "width",
+     "def": "2",
+     "required": false
+    },
+    {
+     "name": "radius",
+     "def": "4",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Options for the active tool: fill, stroke, width and corner radius."
+  },
+  {
+   "name": "ViewportControls",
+   "file": "canvas3d.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "zoom",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "onZoomIn",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onZoomOut",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onFit",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "grid",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onGrid",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Zoom in, zoom out, fit and grid buttons."
+  },
+  {
+   "name": "BarChart",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "series",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "labels",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "116",
+     "required": false
+    },
+    {
+     "name": "stacked",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "grid",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "legend",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "format",
+     "def": "(v) => v",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Bar chart for one or more series. Set stacked to stack the bars."
+  },
+  {
+   "name": "Candles",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "data",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "116",
+     "required": false
+    },
+    {
+     "name": "format",
+     "def": "(v) => v",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Candlestick chart for open and close values."
+  },
+  {
+   "name": "DonutChart",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "data",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "size",
+     "def": "124",
+     "required": false
+    },
+    {
+     "name": "hole",
+     "def": "0.62",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Total'",
+     "required": false
+    },
+    {
+     "name": "format",
+     "def": "(v) => v",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Donut or pie chart (set hole to 0). Hover a slice for a tooltip."
+  },
+  {
+   "name": "LineChart",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "series",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "labels",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "116",
+     "required": false
+    },
+    {
+     "name": "area",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "grid",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "legend",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "format",
+     "def": "(v) => v",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Line chart with an optional area fill. Hover for a crosshair and a tooltip."
+  },
+  {
+   "name": "ScatterPlot",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "points",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "116",
+     "required": false
+    },
+    {
+     "name": "trend",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "xLabel",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "yLabel",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "format",
+     "def": "(v) => v",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Scatter plot with an optional trend line."
+  },
+  {
+   "name": "ChatMessage",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "role",
+     "def": "'assistant'",
+     "required": false
+    },
+    {
+     "name": "name",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "time",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "avatar",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "actions",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "streaming",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "One chat bubble with a role, name, time, avatar and actions."
+  },
+  {
+   "name": "ChatThread",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "title",
+     "def": "'Assistant'",
+     "required": false
+    },
+    {
+     "name": "meta",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "right",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "scroll",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "footer",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Scrolling chat column with a title, a footer and a spring-in on new messages."
+  },
+  {
+   "name": "Citation",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "n",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "source",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "href",
+     "def": "'#'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Numbered source chip that links to a reference."
+  },
+  {
+   "name": "Composer",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "value",
+     "def": "''",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onSend",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onStop",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "busy",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "placeholder",
+     "def": "'Ask anything…'",
+     "required": false
+    },
+    {
+     "name": "model",
+     "def": "'Kinetic 4'",
+     "required": false
+    },
+    {
+     "name": "onModel",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "tokens",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "limit",
+     "def": "128000",
+     "required": false
+    },
+    {
+     "name": "hint",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Message input with send and stop, a model picker, a token limit and a hint row."
+  },
+  {
+   "name": "Reasoning",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "steps",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Reasoning'",
+     "required": false
+    },
+    {
+     "name": "total",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Collapsible list of reasoning steps with a total."
+  },
+  {
+   "name": "Suggest",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "items",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "title",
+     "def": "'Try'",
+     "required": false
+    },
+    {
+     "name": "onPick",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Row of suggested prompts; clicking one calls onPick."
+  },
+  {
+   "name": "TokenMeter",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "used",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "total",
+     "def": "128000",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Context'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Thin meter for context tokens used against the limit."
+  },
+  {
+   "name": "ToolCall",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "name",
+     "def": "'search_docs'",
+     "required": false
+    },
+    {
+     "name": "status",
+     "def": "'done'",
+     "required": false
+    },
+    {
+     "name": "duration",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "args",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "result",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "defaultOpen",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Tool call block with status, duration, arguments and result."
+  },
+  {
+   "name": "TypingDots",
+   "file": "chat.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Three animated dots that show work in progress."
+  },
+  {
+   "name": "Accordion",
+   "file": "Nav.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "items",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "defaultOpen",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Stack of collapsible sections; the first one is open by default."
+  },
+  {
+   "name": "Avatar",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "initials",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "size",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Circle with initials, tinted from the name."
+  },
+  {
+   "name": "AvatarGroup",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "people",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "size",
+     "def": "'sm'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Overlapping row of Avatars for several people."
+  },
+  {
+   "name": "Badge",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "tone",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "dot",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "pulse",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Small status label. Tones: accent, lime, danger."
+  },
+  {
+   "name": "Button",
+   "file": "Button.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "variant",
+     "def": "'default'",
+     "required": false
+    },
+    {
+     "name": "size",
+     "def": "'md'",
+     "required": false
+    },
+    {
+     "name": "block",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "loading",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "icon",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "iconRight",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "The standard button. Variants: default, solid, ghost, soft, danger, lime. Sizes: sm, md, lg."
+  },
+  {
+   "name": "Card",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "lift",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "glow",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Surface with a hairline border, a soft lift and a cursor glow."
+  },
+  {
+   "name": "CardBody",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Padded body for Card content."
+  },
+  {
+   "name": "CardHead",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "title",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "right",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Card title row with an optional slot on the right."
+  },
+  {
+   "name": "Checkbox",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Checkbox with an optional label and a drawn tick."
+  },
+  {
+   "name": "Field",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "hint",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "htmlFor",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Label, hint and spacing around one input."
+  },
+  {
+   "name": "IconButton",
+   "file": "Button.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "size",
+     "def": "'md'",
+     "required": false
+    },
+    {
+     "name": "round",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Square icon button. It needs a label for screen readers."
+  },
+  {
+   "name": "Input",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "icon",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "tail",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Text input with an optional icon and tail slot."
+  },
+  {
+   "name": "Kbd",
+   "file": "Button.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Key cap for shortcuts."
+  },
+  {
+   "name": "Label",
+   "file": "Button.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Small uppercase label."
+  },
+  {
+   "name": "Menu",
+   "file": "Overlays.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "trigger",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "items",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "align",
+     "def": "'left'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Button that opens a menu of items."
+  },
+  {
+   "name": "Progress",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "indeterminate",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Linear progress bar; set indeterminate for a moving stripe."
+  },
+  {
+   "name": "SearchInput",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [],
+   "rest": true,
+   "blurb": "Input with type search."
+  },
+  {
+   "name": "Segmented",
+   "file": "Nav.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "options",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "'View'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Sliding pill selector for a small set of views."
+  },
+  {
+   "name": "Select",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Styled native select."
+  },
+  {
+   "name": "Slider",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "min",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "suffix",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Range slider with a value label."
+  },
+  {
+   "name": "Switch",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "checked",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "On and off switch in button form."
+  },
+  {
+   "name": "Tabs",
+   "file": "Nav.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "tabs",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Tab row with a sliding indicator."
+  },
+  {
+   "name": "Textarea",
+   "file": "Inputs.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Styled multi-line text input."
+  },
+  {
+   "name": "ToastProvider",
+   "file": "Overlays.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Holds the toast stack for its children. Wrap the app once."
+  },
+  {
+   "name": "Tooltip",
+   "file": "Display.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "tip",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Hover and focus hint above any child."
+  },
+  {
+   "name": "Compass",
+   "file": "esoteric.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "heading",
+     "def": "42",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "size",
+     "def": "132",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Rotating compass dial that reports its heading."
+  },
+  {
+   "name": "Knob",
+   "file": "esoteric.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "value",
+     "def": "42",
+     "required": false
+    },
+    {
+     "name": "min",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "step",
+     "def": "1",
+     "required": false
+    },
+    {
+     "name": "size",
+     "def": "84",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Drive'",
+     "required": false
+    },
+    {
+     "name": "unit",
+     "def": "'%'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Turnable rotary knob. Drag up or down, or use the arrow keys."
+  },
+  {
+   "name": "Odometer",
+   "file": "esoteric.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "value",
+     "def": "1024",
+     "required": false
+    },
+    {
+     "name": "digits",
+     "def": "4",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Distance'",
+     "required": false
+    },
+    {
+     "name": "unit",
+     "def": "'m'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Mechanical digit counter that rolls each wheel."
+  },
+  {
+   "name": "PatchBay",
+   "file": "esoteric.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "outputs",
+     "def": "BAY_OUT",
+     "required": false
+    },
+    {
+     "name": "inputs",
+     "def": "BAY_IN",
+     "required": false
+    },
+    {
+     "name": "initial",
+     "def": "[ { from: 'osc', to: 'filter' }, { from: 'l...",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Sockets you connect with patch cables."
+  },
+  {
+   "name": "RouteBay",
+   "file": "routebay.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "initialNodes",
+     "def": "ROUTE_NODES",
+     "required": false
+    },
+    {
+     "name": "initialLinks",
+     "def": "ROUTE_LINKS",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "300",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Node graph editor with draggable nodes and links. Save and load a flow as JSON."
+  },
+  {
+   "name": "Spectrum",
+   "file": "esoteric.jsx",
+   "group": "Curious",
+   "props": [
+    {
+     "name": "bars",
+     "def": "26",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Spectrum'",
+     "required": false
+    },
+    {
+     "name": "live",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Animated bar spectrum display."
+  },
+  {
+   "name": "Breadcrumb",
+   "file": "command.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "items",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "onPick",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Trail of parent pages; onPick reports the chosen item."
+  },
+  {
+   "name": "CommandPalette",
+   "file": "command.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "open",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "onClose",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "groups",
+     "def": "COMMANDS",
+     "required": false
+    },
+    {
+     "name": "onRun",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "remember",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "storageKey",
+     "def": "CMD_STORE",
+     "required": false
+    },
+    {
+     "name": "placeholder",
+     "def": "'Type a command or search…'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Command dialog with search and arrow keys. Renders when open is true."
+  },
+  {
+   "name": "DataGrid",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "columns",
+     "def": "GRID_COLUMNS",
+     "required": false
+    },
+    {
+     "name": "rows",
+     "def": "GRID_ROWS",
+     "required": false
+    },
+    {
+     "name": "pageSize",
+     "def": "6",
+     "required": false
+    },
+    {
+     "name": "selectable",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "editable",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "reorder",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "pinnable",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "onEdit",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Sortable, selectable table with paging."
+  },
+  {
+   "name": "FilterChips",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "filters",
+     "def": "FILTERS",
+     "required": false
+    },
+    {
+     "name": "initial",
+     "def": "['live']",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Toggleable filter chips that report the active set."
+  },
+  {
+   "name": "NavTree",
+   "file": "command.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "groups",
+     "def": "NAV_GROUPS",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "'components'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Sidebar tree of groups and items with one active item."
+  },
+  {
+   "name": "Pagination",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "page",
+     "def": "1",
+     "required": false
+    },
+    {
+     "name": "pages",
+     "def": "4",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Page buttons with previous and next."
+  },
+  {
+   "name": "Stepper",
+   "file": "command.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "steps",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "active",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "onStep",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Row of numbered steps with a done state for earlier steps."
+  },
+  {
+   "name": "TreeView",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "nodes",
+     "def": "TREE",
+     "required": false
+    },
+    {
+     "name": "defaultOpen",
+     "def": "['src', 'lib']",
+     "required": false
+    },
+    {
+     "name": "onPick",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Nested file tree with expandable folders."
+  },
+  {
+   "name": "CompareSlider",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "before",
+     "def": "'Before'",
+     "required": false
+    },
+    {
+     "name": "after",
+     "def": "'After'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Before and after compare with a draggable split."
+  },
+  {
+   "name": "DiffBlock",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "lines",
+     "def": "DIFF_LINES",
+     "required": false
+    },
+    {
+     "name": "file",
+     "def": "'src/lib/Display.jsx'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Code diff with added and removed lines."
+  },
+  {
+   "name": "JsonTree",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "data",
+     "def": "JSON_DATA",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Expandable JSON viewer."
+  },
+  {
+   "name": "LogViewer",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "lines",
+     "def": "LOG_LINES",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Scrolling log lines with a level filter."
+  },
+  {
+   "name": "QrBlock",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "value",
+     "def": "'https://kinetic.dev/palette/indigo'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "QR style block for a short value."
+  },
+  {
+   "name": "SignaturePad",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Canvas you draw a signature on; clear and export."
+  },
+  {
+   "name": "Dropzone",
+   "file": "formx.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "onFiles",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "accept",
+     "def": "'png, jpg, svg, pdf'",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "5",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Drag or browse to add files, up to max files."
+  },
+  {
+   "name": "OtpField",
+   "file": "formx.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "length",
+     "def": "6",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "One-time code boxes that move focus as you type."
+  },
+  {
+   "name": "PasswordMeter",
+   "file": "formx.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "defaultValue",
+     "def": "'K1netic!'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Password field with a strength meter."
+  },
+  {
+   "name": "Rating",
+   "file": "formx.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "value",
+     "def": "4",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "5",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "'Rating'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Star rating with hover and keyboard support."
+  },
+  {
+   "name": "TagInput",
+   "file": "formx.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "suggestions",
+     "def": "TAG_SUGGEST",
+     "required": false
+    },
+    {
+     "name": "placeholder",
+     "def": "'Add a tag…'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Tag entry with suggestions and backspace to remove."
+  },
+  {
+   "name": "CrtScreen",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "scanlines",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "flicker",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Wrapper that adds scanlines and optional flicker to its children."
+  },
+  {
+   "name": "HighScores",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "rows",
+     "def": "SCORES",
+     "required": false
+    },
+    {
+     "name": "title",
+     "def": "'High scores'",
+     "required": false
+    },
+    {
+     "name": "onCoin",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Arcade high score table with a coin action."
+  },
+  {
+   "name": "Jukebox",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "tracks",
+     "def": "JUKE_TRACKS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Track picker that plays a preview."
+  },
+  {
+   "name": "Playlist",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "items",
+     "def": "TRACKS",
+     "required": false
+    },
+    {
+     "name": "active",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "onPick",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "title",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Track list with the active row highlighted."
+  },
+  {
+   "name": "Transport",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "playing",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "onToggle",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onPrev",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onNext",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "elapsed",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "duration",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "volume",
+     "def": "70",
+     "required": false
+    },
+    {
+     "name": "onVolume",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "shuffle",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "onShuffle",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "repeat",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "onRepeat",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Play controls row: play, previous, next, time, volume, shuffle and repeat."
+  },
+  {
+   "name": "VideoPlayer",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "title",
+     "def": "'Neon alley — cut 04'",
+     "required": false
+    },
+    {
+     "name": "meta",
+     "def": "'prores 422 · 1920×1080'",
+     "required": false
+    },
+    {
+     "name": "duration",
+     "def": "182",
+     "required": false
+    },
+    {
+     "name": "chapters",
+     "def": "[12, 48, 96, 140]",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Mock video player with a scrub bar and chapters."
+  },
+  {
+   "name": "Waveform",
+   "file": "media.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "peaks",
+     "def": "PEAKS",
+     "required": false
+    },
+    {
+     "name": "progress",
+     "def": "0.32",
+     "required": false
+    },
+    {
+     "name": "duration",
+     "def": "214",
+     "required": false
+    },
+    {
+     "name": "onSeek",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "height",
+     "def": "44",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Audio waveform with a progress fill you can click to seek."
+  },
+  {
+   "name": "Abacus",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "14",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Bead frame that shows a value as rows of beads."
+  },
+  {
+   "name": "BadgeCount",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "3",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Bell icon with a count badge that bumps when the value changes."
+  },
+  {
+   "name": "BarLabels",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "58",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Value shown as a label on a growing bar."
+  },
+  {
+   "name": "BigCount",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "11730",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Large tabular number with a thin unit beside it."
+  },
+  {
+   "name": "BlurCount",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "format",
+     "def": "group",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Number that resolves from a blur when the value changes."
+  },
+  {
+   "name": "CountUp",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "duration",
+     "def": "620",
+     "required": false
+    },
+    {
+     "name": "format",
+     "def": "(n) => n",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Animates from the old value to the new value."
+  },
+  {
+   "name": "DeltaTag",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "12.4",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Small change tag; red for down and green for up."
+  },
+  {
+   "name": "DiceRoll",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "5",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Die face with pips that shakes when the value changes."
+  },
+  {
+   "name": "DotMatrix",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Digits drawn from a dot grid."
+  },
+  {
+   "name": "FlipCard",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Split-flap digit card that flips to the new number."
+  },
+  {
+   "name": "LikeCount",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Heart button with a count and a small heart burst."
+  },
+  {
+   "name": "NumberStepper",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "3",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "min",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "99",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Minus and plus stepper that clamps to min and max."
+  },
+  {
+   "name": "NumberWall",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "The full wall: twenty number displays and a Roll all button. Click a tile to change one value."
+  },
+  {
+   "name": "PopCount",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "format",
+     "def": "group",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Number that pops with a spring when the value changes."
+  },
+  {
+   "name": "PriceDrop",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "from",
+     "def": "34",
+     "required": false
+    },
+    {
+     "name": "to",
+     "def": "29",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Old price struck through, new price in lime."
+  },
+  {
+   "name": "PushUp",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "format",
+     "def": "group",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Digits push up from below like an odometer."
+  },
+  {
+   "name": "RollDigits",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Each digit rolls in on its own column."
+  },
+  {
+   "name": "Scramble",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Digits shuffle before they settle on the value."
+  },
+  {
+   "name": "Segments",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Seven-segment display digits."
+  },
+  {
+   "name": "Stagger",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Digits enter one after another with a delay."
+  },
+  {
+   "name": "Tally",
+   "file": "numbers.jsx",
+   "group": "Numbers",
+   "props": [
+    {
+     "name": "value",
+     "def": "7",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Tally marks grouped in fives."
+  },
+  {
+   "name": "BrandSurface",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "seed",
+     "def": "'kinetic'",
+     "required": false
+    },
+    {
+     "name": "kind",
+     "def": "'mesh'",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "132",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Generative SVG brand art from a seed, drawn with the active palette tokens."
+  },
+  {
+   "name": "BulkBar",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "count",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "total",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "actions",
+     "def": "BULK_ACTIONS",
+     "required": false
+    },
+    {
+     "name": "onAction",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onClear",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Action bar for selected rows. Slides into view when the count is above zero."
+  },
+  {
+   "name": "MobileShell",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "title",
+     "def": "'Kinetic'",
+     "required": false
+    },
+    {
+     "name": "back",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "onBack",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "tabs",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "active",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "right",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Small app frame with a top bar, a scroll body and a bottom tab bar."
+  },
+  {
+   "name": "SoundSwitch",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Toggle for the WebAudio cue layer and haptics. Remembers the choice."
+  },
+  {
+   "name": "Timeline",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "days",
+     "def": "21",
+     "required": false
+    },
+    {
+     "name": "today",
+     "def": "7",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Gantt bars on a day grid. Arrow keys move a bar, Shift plus arrows resize it."
+  },
+  {
+   "name": "Tour",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "open",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "steps",
+     "def": "TOUR_STEPS",
+     "required": false
+    },
+    {
+     "name": "onClose",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onFinish",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Coach-mark walkthrough that highlights a target and steps through a list of tips."
+  },
+  {
+   "name": "WorkspaceBar",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "props": [
+    {
+     "name": "views",
+     "def": "WORKSPACE_VIEWS",
+     "required": false
+    },
+    {
+     "name": "storageKey",
+     "def": "'kinetic.views.v1'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Saved views row with a filter field, save and delete, stored in localStorage."
+  },
+  {
+   "name": "Banner",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "tone",
+     "def": "'info'",
+     "required": false
+    },
+    {
+     "name": "title",
+     "def": "'Heads up'",
+     "required": false
+    },
+    {
+     "name": "text",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "action",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onClose",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Inline message bar with a tone, a title, text and an optional action."
+  },
+  {
+   "name": "ConfirmDialog",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "open",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "title",
+     "def": "'Delete this pipeline?'",
+     "required": false
+    },
+    {
+     "name": "text",
+     "def": "'The pipeline and its 12 runs will be remov...",
+     "required": false
+    },
+    {
+     "name": "confirmLabel",
+     "def": "'Delete'",
+     "required": false
+    },
+    {
+     "name": "cancelLabel",
+     "def": "'Keep it'",
+     "required": false
+    },
+    {
+     "name": "danger",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "onConfirm",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onCancel",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Modal that asks before a destructive action."
+  },
+  {
+   "name": "Drawer",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "open",
+     "def": "false",
+     "required": false
+    },
+    {
+     "name": "title",
+     "def": "'Details'",
+     "required": false
+    },
+    {
+     "name": "onClose",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "side",
+     "def": "'right'",
+     "required": false
+    },
+    {
+     "name": "width",
+     "def": "320",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Side panel that slides in from the left or right."
+  },
+  {
+   "name": "EmptyState",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "icon",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "title",
+     "def": "'Nothing here yet'",
+     "required": false
+    },
+    {
+     "name": "text",
+     "def": "'Create the first item and it will show up ...",
+     "required": false
+    },
+    {
+     "name": "action",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Placeholder with an icon, text and an action for empty lists."
+  },
+  {
+   "name": "Popover",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "trigger",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "align",
+     "def": "'left'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Click-to-open panel anchored to its trigger."
+  },
+  {
+   "name": "Skeleton",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "w",
+     "def": "'100%'",
+     "required": false
+    },
+    {
+     "name": "h",
+     "def": "10",
+     "required": false
+    },
+    {
+     "name": "shape",
+     "def": "'bar'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "style",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Loading placeholder bar, circle or square."
+  },
+  {
+   "name": "SkeletonCard",
+   "file": "states.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "lines",
+     "def": "3",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Card-shaped loading placeholder with a number of lines."
+  },
+  {
+   "name": "Arrangement",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "tracks",
+     "def": "ARR_TRACKS",
+     "required": false
+    },
+    {
+     "name": "bars",
+     "def": "BARS",
+     "required": false
+    },
+    {
+     "name": "bpm",
+     "def": "124",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Timeline of track clips across bars at a tempo."
+  },
+  {
+   "name": "AutomationLane",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "initial",
+     "def": "AUTO_POINTS",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Filter cutoff'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Draggable points on a curve for one parameter."
+  },
+  {
+   "name": "Fader",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "value",
+     "def": "70",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "'Gain'",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "96",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Vertical fader with a live value label."
+  },
+  {
+   "name": "GraphicEq",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "initial",
+     "def": "'vocal'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Bank of sliders with presets."
+  },
+  {
+   "name": "LevelMeter",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "live",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "gain",
+     "def": "0.82",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Master out'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Animated level meter with peak hold."
+  },
+  {
+   "name": "Metronome",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "tempo",
+     "def": "124",
+     "required": false
+    },
+    {
+     "name": "min",
+     "def": "60",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "200",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Tempo dial with min and max limits."
+  },
+  {
+   "name": "MixerBank",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "channels",
+     "def": "MIX_CHANNELS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Channel strips with fader, meter, pan and mute or solo."
+  },
+  {
+   "name": "PianoKeys",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "octaves",
+     "def": "2",
+     "required": false
+    },
+    {
+     "name": "start",
+     "def": "3",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Playable piano keyboard."
+  },
+  {
+   "name": "SendRack",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "sends",
+     "def": "SENDS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Send levels from one channel to buses."
+  },
+  {
+   "name": "StepSequencer",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "props": [
+    {
+     "name": "tracks",
+     "def": "SEQ_TRACKS",
+     "required": false
+    },
+    {
+     "name": "bpm",
+     "def": "124",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Grid sequencer with playing steps."
+  },
+  {
+   "name": "DensitySwitch",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Three-way control for tight, default and roomy control heights."
+  },
+  {
+   "name": "PaletteGrid",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "props": [
+    {
+     "name": "onPick",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Grid of palette swatches; onPick gives the id."
+  },
+  {
+   "name": "ThemeLink",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Copy a link with the active theme, or download the resolved tokens as JSON."
+  },
+  {
+   "name": "ThemeProvider",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "props": [
+    {
+     "name": "defaultPalette",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "defaultFont",
+     "def": "DEFAULT_FONT",
+     "required": false
+    },
+    {
+     "name": "defaultScale",
+     "def": "DEFAULT_SCALE",
+     "required": false
+    },
+    {
+     "name": "defaultMono",
+     "def": "DEFAULT_MONO",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Sets palette, font, scale and mono on <html> and remembers them in localStorage."
+  },
+  {
+   "name": "ThemeSwitcher",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "props": [
+    {
+     "name": "side",
+     "def": "'left'",
+     "required": false
+    },
+    {
+     "name": "openLabel",
+     "def": "'Theme'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Floating dock with a Color tab and a Type tab."
+  },
+  {
+   "name": "TypePanel",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "props": [
+    {
+     "name": "onPick",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Panel for font, size scale and code font."
+  },
+  {
+   "name": "Calendar",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "markers",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "rangeFrom",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "rangeTo",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "today",
+     "def": "isoDate(new Date())",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Month grid with markers and optional range ends."
+  },
+  {
+   "name": "Countdown",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "seconds",
+     "def": "542",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Session'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Seconds that count down to zero."
+  },
+  {
+   "name": "DatePicker",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "value",
+     "def": "'2026-12-27'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "'Due date'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Date input with a calendar popover."
+  },
+  {
+   "name": "DateRange",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "from",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "to",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Two date fields, from and to."
+  },
+  {
+   "name": "RelativeTime",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "date",
+     "def": "new Date(Date.now() - 132000)",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Time shown as \"2 minutes ago\" and kept up to date."
+  },
+  {
+   "name": "ScheduleRow",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "events",
+     "def": "SCHEDULE",
+     "required": false
+    },
+    {
+     "name": "days",
+     "def": "['Mon', 'Tue', 'Wed', 'Thu', 'Fri']",
+     "required": false
+    },
+    {
+     "name": "start",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "end",
+     "def": "18",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Week grid with events placed by day and hour."
+  },
+  {
+   "name": "ActionTile",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "icon",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "'Action'",
+     "required": false
+    },
+    {
+     "name": "hint",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "kbd",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onClick",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "tone",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Big icon button tile with a label, a hint and a shortcut key."
+  },
+  {
+   "name": "CopyField",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "value",
+     "def": "''",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Copy'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Read-only field with a copy button."
+  },
+  {
+   "name": "Gauge",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "value",
+     "def": "68",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Load'",
+     "required": false
+    },
+    {
+     "name": "unit",
+     "def": "'%'",
+     "required": false
+    },
+    {
+     "name": "size",
+     "def": "138",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Arc gauge for a value against a max."
+  },
+  {
+   "name": "Heatcells",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "weeks",
+     "def": "16",
+     "required": false
+    },
+    {
+     "name": "days",
+     "def": "7",
+     "required": false
+    },
+    {
+     "name": "seed",
+     "def": "5",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Activity'",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Contribution heatmap of weeks by days."
+  },
+  {
+   "name": "KeyValue",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "rows",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Two-column list of keys and values."
+  },
+  {
+   "name": "Meter",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "value",
+     "def": "64",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Gain'",
+     "required": false
+    },
+    {
+     "name": "segments",
+     "def": "22",
+     "required": false
+    },
+    {
+     "name": "peak",
+     "def": "true",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Segmented level meter with an optional peak."
+  },
+  {
+   "name": "Sparkline",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "data",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "26",
+     "required": false
+    },
+    {
+     "name": "tone",
+     "def": "'accent'",
+     "required": false
+    },
+    {
+     "name": "area",
+     "def": "true",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Tiny line chart with optional area fill."
+  },
+  {
+   "name": "StatTile",
+   "file": "widgets.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "label",
+     "def": "'Throughput'",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "'4,218'",
+     "required": false
+    },
+    {
+     "name": "unit",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "delta",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "tone",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "data",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "action",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Stat card with label, value, delta, tone and a sparkline."
+  }
+ ],
+ "data": [
+  {
+   "name": "BAR_LABELS",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Weekday labels for BarChart."
+  },
+  {
+   "name": "BAR_SERIES",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Sample bar series."
+  },
+  {
+   "name": "BULK_ACTIONS",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Default actions for BulkBar."
+  },
+  {
+   "name": "CANDLE_DATA",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Sample candlestick values."
+  },
+  {
+   "name": "COMMANDS",
+   "file": "command.jsx",
+   "group": "Data",
+   "blurb": "Command palette items."
+  },
+  {
+   "name": "COMMENT_THREADS",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "blurb": "Sample comment threads for CommentPins."
+  },
+  {
+   "name": "DEFAULT_FONT",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "UI font id used on the first visit."
+  },
+  {
+   "name": "DEFAULT_MONO",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Code font id used on the first visit."
+  },
+  {
+   "name": "DEFAULT_PALETTE",
+   "file": "palettes.js",
+   "group": "Theme",
+   "blurb": "Palette id used on the first visit."
+  },
+  {
+   "name": "DEFAULT_SCALE",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Size scale id used on the first visit."
+  },
+  {
+   "name": "DENSITIES",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "blurb": "Density ids, names and notes for DensitySwitch."
+  },
+  {
+   "name": "DIFF_LINES",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "blurb": "Sample diff lines."
+  },
+  {
+   "name": "DONUT_DATA",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Sample donut slices."
+  },
+  {
+   "name": "DRAW_PALETTE",
+   "file": "draw.jsx",
+   "group": "Canvas",
+   "blurb": "Swatches for PaletteStrip."
+  },
+  {
+   "name": "DRAW_TOOLS",
+   "file": "draw.jsx",
+   "group": "Canvas",
+   "blurb": "Drawing tool list for DrawToolbar."
+  },
+  {
+   "name": "EQ_BANDS",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "blurb": "Ten equalizer band labels."
+  },
+  {
+   "name": "EQ_PRESETS",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "blurb": "Equalizer presets."
+  },
+  {
+   "name": "FEEL_CUES",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Names and notes for the built-in sound cues."
+  },
+  {
+   "name": "FILTERS",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "blurb": "Sample filter chips."
+  },
+  {
+   "name": "FONTS",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "UI font stacks."
+  },
+  {
+   "name": "GRID_COLUMNS",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "blurb": "Sample table columns for DataGrid."
+  },
+  {
+   "name": "GRID_ROWS",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "blurb": "Sample table rows for DataGrid."
+  },
+  {
+   "name": "KANBAN_CARDS",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "blurb": "Sample kanban cards."
+  },
+  {
+   "name": "KANBAN_COLUMNS",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "blurb": "Sample kanban columns."
+  },
+  {
+   "name": "LINE_LABELS",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Month labels for LineChart."
+  },
+  {
+   "name": "LINE_SERIES",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Three sample line series."
+  },
+  {
+   "name": "LOG_LINES",
+   "file": "devtools.jsx",
+   "group": "Dev tools",
+   "blurb": "Sample log lines."
+  },
+  {
+   "name": "MIX_CHANNELS",
+   "file": "daw.jsx",
+   "group": "Studio",
+   "blurb": "Sample mixer channels."
+  },
+  {
+   "name": "MONO_FONTS",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Code font stacks."
+  },
+  {
+   "name": "NAV_GROUPS",
+   "file": "command.jsx",
+   "group": "Data",
+   "blurb": "Sidebar groups for NavTree."
+  },
+  {
+   "name": "ORBIT_TAGS",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "blurb": "Sample tags for OrbitCloud."
+  },
+  {
+   "name": "PALETTES",
+   "file": "palettes.js",
+   "group": "Theme",
+   "blurb": "All 24 palettes with id, name, mode and group."
+  },
+  {
+   "name": "PIE_DATA",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Sample pie slices."
+  },
+  {
+   "name": "PRESENCE_PEOPLE",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "blurb": "Sample cursors for Presence."
+  },
+  {
+   "name": "ROUTE_LINKS",
+   "file": "routebay.jsx",
+   "group": "Curious",
+   "blurb": "Start links for RouteBay."
+  },
+  {
+   "name": "ROUTE_NODES",
+   "file": "routebay.jsx",
+   "group": "Curious",
+   "blurb": "Start nodes for RouteBay."
+  },
+  {
+   "name": "ROUTE_PRESETS",
+   "file": "routebay.jsx",
+   "group": "Curious",
+   "blurb": "Saved flows for RouteBay."
+  },
+  {
+   "name": "SCALES",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Size scales from micro to large."
+  },
+  {
+   "name": "SCATTER_DATA",
+   "file": "charts.jsx",
+   "group": "Charts",
+   "blurb": "Sample scatter points."
+  },
+  {
+   "name": "SCHEDULE",
+   "file": "datetime.jsx",
+   "group": "Time",
+   "blurb": "Sample week events for ScheduleRow."
+  },
+  {
+   "name": "STICKERS",
+   "file": "boards.jsx",
+   "group": "Boards",
+   "blurb": "Sample stickers for StickerWall."
+  },
+  {
+   "name": "TIMELINE_TASKS",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Sample rows for Timeline."
+  },
+  {
+   "name": "TOUR_STEPS",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Default steps for Tour in the demo."
+  },
+  {
+   "name": "TRACKS",
+   "file": "media.jsx",
+   "group": "Media",
+   "blurb": "Sample tracks for Playlist."
+  },
+  {
+   "name": "TREE",
+   "file": "datagrid.jsx",
+   "group": "Data",
+   "blurb": "Sample file tree for TreeView."
+  },
+  {
+   "name": "WORKSPACE_VIEWS",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Default saved views for WorkspaceBar."
+  }
+ ],
+ "helpers": [
+  {
+   "name": "applyDensity",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "blurb": "Writes the density id onto an element (default: <html>)."
+  },
+  {
+   "name": "applyPalette",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "blurb": "Writes a palette id or object to a target element (default: <html>)."
+  },
+  {
+   "name": "applyTypography",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Writes font, scale and mono to a target element (default: <html>)."
+  },
+  {
+   "name": "cx",
+   "file": "motion.js",
+   "group": "Theme",
+   "blurb": "Joins class names and drops false values."
+  },
+  {
+   "name": "fontById",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Finds one UI font by id."
+  },
+  {
+   "name": "glowHandlers",
+   "file": "motion.js",
+   "group": "Theme",
+   "blurb": "Pointer handlers for the cursor spotlight. Spread them on a .k-glow element."
+  },
+  {
+   "name": "haptic",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Short vibration through the Vibration API when the device supports it."
+  },
+  {
+   "name": "isSoundOn",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Returns true when the cue layer is on."
+  },
+  {
+   "name": "mix",
+   "file": "palettes.js",
+   "group": "Theme",
+   "blurb": "Mixes two hex colors."
+  },
+  {
+   "name": "monoById",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Finds one code font by id."
+  },
+  {
+   "name": "paletteById",
+   "file": "palettes.js",
+   "group": "Theme",
+   "blurb": "Finds one palette by id."
+  },
+  {
+   "name": "playCue",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Play a short WebAudio cue and fire a haptic pulse. Needs a user gesture first."
+  },
+  {
+   "name": "readableOn",
+   "file": "palettes.js",
+   "group": "Theme",
+   "blurb": "Picks a readable text color for a background."
+  },
+  {
+   "name": "resolvePalette",
+   "file": "palettes.js",
+   "group": "Theme",
+   "blurb": "Returns the full token map for a palette."
+  },
+  {
+   "name": "resolveTypography",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Returns the type token map for a font, scale and mono."
+  },
+  {
+   "name": "scaleById",
+   "file": "typography.js",
+   "group": "Theme",
+   "blurb": "Finds one size scale by id."
+  },
+  {
+   "name": "setSound",
+   "file": "workspace.jsx",
+   "group": "Other",
+   "blurb": "Turns the cue layer on or off and stores the choice."
+  },
+  {
+   "name": "themeLink",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "blurb": "Build a URL that carries the palette, type and density settings."
+  },
+  {
+   "name": "themeTokens",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "blurb": "Resolve palette and type settings into a flat object of CSS variables."
+  },
+  {
+   "name": "useIndicator",
+   "file": "motion.js",
+   "group": "Theme",
+   "blurb": "Measures items so an indicator can slide between them."
+  },
+  {
+   "name": "useTheme",
+   "file": "theme.jsx",
+   "group": "Theme",
+   "blurb": "Reads palette, font and scale state from ThemeProvider."
+  },
+  {
+   "name": "useToast",
+   "file": "Overlays.jsx",
+   "group": "Core",
+   "blurb": "Returns push to show a toast. Use inside ToastProvider."
+  }
+ ]
+}

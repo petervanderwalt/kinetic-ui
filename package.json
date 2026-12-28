@@ -1,0 +1,26 @@
+{
+  "name": "kinetic-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "docs": "node scripts/build-docs.mjs",
+    "predev": "node scripts/build-docs.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "prebuild": "node scripts/build-docs.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "build:lib": "vite build --config vite.lib.config.js",
+    "build:pkg": "node scripts/build-package.mjs",
+    "pack": "npm run build:pkg && npm pack ./package --pack-destination .",
+    "test": "npm run build:lib && node scripts/test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
