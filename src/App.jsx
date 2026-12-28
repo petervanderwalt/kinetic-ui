@@ -202,6 +202,18 @@ import {
   ElasticToggle,
   DragList,
   DRAG_ITEMS,
+  BorderBeam,
+  Meteors,
+  Shimmer,
+  SHIMMER_TEXT,
+  Typewriter,
+  TYPEWRITER_TEXT,
+  StackedCards,
+  STACKED_CARDS,
+  Orbit,
+  GradientText,
+  GRADIENT_TEXT,
+  NumberTicker,
 } from './lib/index.js'
 import {
   Plus,
@@ -548,7 +560,15 @@ function Demo() {
             ['62', 'Trail', 'trail'],
             ['63', 'Elastic', 'elastic'],
             ['64', 'Draglist', 'draglist'],
-            ['65', 'Docs', 'docs'],
+            ['66', 'Beam', 'beam'],
+            ['67', 'Meteors', 'meteors'],
+            ['68', 'Shimmer', 'shimmer'],
+            ['69', 'Typewriter', 'typewriter'],
+            ['70', 'Stacked', 'stacked'],
+            ['71', 'Orbit', 'orbit'],
+            ['72', 'Gradtext', 'gradtext'],
+            ['73', 'Ticker', 'ticker'],
+            ['74', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2977,8 +2997,120 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="beam"
+          index="66"
+          title="Beam"
+          note="An animated border beam."
+        >
+          <Card className="span3">
+            <CardHead title="Border beam" />
+            <CardBody>
+              <BorderBeam />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="meteors"
+          index="67"
+          title="Meteors"
+          note="Falling meteor streaks."
+        >
+          <Card className="span6">
+            <CardHead title="Meteors" />
+            <CardBody>
+              <Meteors />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="shimmer"
+          index="68"
+          title="Shimmer"
+          note="Text that shimmers."
+        >
+          <Card className="span3">
+            <CardHead title="Shimmer" />
+            <CardBody>
+              <Shimmer text={SHIMMER_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="typewriter"
+          index="69"
+          title="Typewriter"
+          note="Text types itself out."
+        >
+          <Card className="span3">
+            <CardHead title="Typewriter" />
+            <CardBody>
+              <Typewriter text={TYPEWRITER_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="stacked"
+          index="70"
+          title="Stacked"
+          note="Cards stack and advance on click."
+        >
+          <Card className="span3">
+            <CardHead title="Stacked cards" />
+            <CardBody>
+              <StackedCards />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="orbit"
+          index="71"
+          title="Orbit"
+          note="Dots orbit a core."
+        >
+          <Card className="span3">
+            <CardHead title="Orbit" />
+            <CardBody>
+              <Orbit />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="gradtext"
+          index="72"
+          title="Gradtext"
+          note="Text with a moving gradient."
+        >
+          <Card className="span3">
+            <CardHead title="Gradient text" />
+            <CardBody>
+              <GradientText text={GRADIENT_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="ticker"
+          index="73"
+          title="Ticker"
+          note="A number that counts up."
+        >
+          <Card className="span3">
+            <CardHead title="Number ticker" />
+            <CardBody>
+              <NumberTicker />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="65"
+          index="74"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

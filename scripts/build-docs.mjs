@@ -85,6 +85,14 @@ const GROUPS = {
   'trail.jsx': 'Motion',
   'elastic.jsx': 'Motion',
   'draglist.jsx': 'Motion',
+  'borderbeam.jsx': 'Motion',
+  'meteors.jsx': 'Motion',
+  'shimmer.jsx': 'Motion',
+  'typewriter.jsx': 'Motion',
+  'stackedcards.jsx': 'Motion',
+  'orbit.jsx': 'Motion',
+  'gradienttext.jsx': 'Motion',
+  'numberticker.jsx': 'Widgets',
 }
 
 let notes = {}

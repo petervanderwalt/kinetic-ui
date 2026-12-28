@@ -3206,6 +3206,20 @@
    "blurb": ""
   },
   {
+   "name": "BorderBeam",
+   "file": "borderbeam.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "ConfettiBurst",
    "file": "confetti.jsx",
    "group": "Motion",
@@ -3325,6 +3339,25 @@
    "blurb": "List with move up and down buttons."
   },
   {
+   "name": "GradientText",
+   "file": "gradienttext.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "GRADIENT_TEXT",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "MagneticButton",
    "file": "motionx.jsx",
    "group": "Motion",
@@ -3368,10 +3401,48 @@
    "blurb": ""
   },
   {
+   "name": "Meteors",
+   "file": "meteors.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "count",
+     "def": "12",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "MorphShape",
    "file": "morph.jsx",
    "group": "Motion",
    "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "Orbit",
+   "file": "orbit.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "count",
+     "def": "6",
+     "required": false
+    },
     {
      "name": "className",
      "def": "",
@@ -3487,10 +3558,48 @@
    "blurb": "Fades in when scrolled into view."
   },
   {
+   "name": "Shimmer",
+   "file": "shimmer.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "SHIMMER_TEXT",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "SpringBox",
    "file": "springbox.jsx",
    "group": "Motion",
    "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "StackedCards",
+   "file": "stackedcards.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "cards",
+     "def": "STACKED_CARDS",
+     "required": false
+    },
     {
      "name": "className",
      "def": "",
@@ -3542,6 +3651,30 @@
    ],
    "rest": false,
    "blurb": "Card that tilts toward the pointer."
+  },
+  {
+   "name": "Typewriter",
+   "file": "typewriter.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "TYPEWRITER_TEXT",
+     "required": false
+    },
+    {
+     "name": "speed",
+     "def": "60",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "WaveText",
@@ -5258,6 +5391,30 @@
    "blurb": "Segmented level meter with an optional peak."
   },
   {
+   "name": "NumberTicker",
+   "file": "numberticker.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "value",
+     "def": "1280",
+     "required": false
+    },
+    {
+     "name": "duration",
+     "def": "1200",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "ProgressRing",
    "file": "progressring.jsx",
    "group": "Widgets",
@@ -5530,6 +5687,12 @@
    "blurb": "Sample stages for FunnelChart."
   },
   {
+   "name": "GRADIENT_TEXT",
+   "file": "gradienttext.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "GRID_COLUMNS",
    "file": "datagrid.jsx",
    "group": "Data",
@@ -5722,6 +5885,18 @@
    "blurb": ""
   },
   {
+   "name": "SHIMMER_TEXT",
+   "file": "shimmer.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
+   "name": "STACKED_CARDS",
+   "file": "stackedcards.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "STICKERS",
    "file": "boards.jsx",
    "group": "Boards",
@@ -5756,6 +5931,12 @@
    "file": "treemap.jsx",
    "group": "Charts",
    "blurb": "Sample data for Treemap."
+  },
+  {
+   "name": "TYPEWRITER_TEXT",
+   "file": "typewriter.jsx",
+   "group": "Motion",
+   "blurb": ""
   },
   {
    "name": "WAVE_TEXT",
