@@ -4,12 +4,13 @@ import App from './App.jsx'
 import './lib/kinetic.css'
 import './demo.css'
 
-console.log('MAIN EXECUTING')
-window.addEventListener('error', (e) => { console.error('WINDOW ERROR', e.message, e.error && e.error.stack) })
-window.addEventListener('unhandledrejection', (e) => { console.error('UNHANDLED REJECTION', e.reason) })
-console.log('ROOT EL', document.getElementById('root'))
+class EB extends React.Component {
+  constructor(p){super(p);this.state={err:null}}
+  static getDerivedStateFromError(e){return {err:e}}
+  render(){if(this.state.err) return React.createElement('pre',null,String(this.state.err&&this.state.err.stack||this.state.err)); return this.props.children}
+}
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <App />
+    <EB><App /></EB>
   </React.StrictMode>
 )
