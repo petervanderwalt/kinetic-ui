@@ -179,6 +179,18 @@ import {
   CROP_PRESETS,
   RichTextEditor,
   RTE_SAMPLE,
+  ParallaxScene,
+  PARALLAX_LAYERS,
+  ScrambleText,
+  SCRAMBLE_TEXT,
+  ConfettiBurst,
+  CONFETTI_COLORS,
+  RippleCard,
+  SpringBox,
+  MorphShape,
+  WaveText,
+  WAVE_TEXT,
+  ProgressRing,
 } from './lib/index.js'
 import {
   Plus,
@@ -509,7 +521,15 @@ function Demo() {
             ['44', 'Wizard', 'wizard'],
             ['45', 'Cropper', 'cropper'],
             ['46', 'Rich text', 'richtext'],
-            ['47', 'Docs', 'docs'],
+            ['48', 'Parallax', 'parallax'],
+            ['49', 'Scramble', 'scramble'],
+            ['50', 'Confetti', 'confetti'],
+            ['51', 'Ripple', 'ripple'],
+            ['52', 'Spring', 'springbox'],
+            ['53', 'Morph', 'morph'],
+            ['54', 'Wave', 'wave'],
+            ['55', 'Ring', 'ring'],
+            ['56', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2714,8 +2734,120 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="parallax"
+          index="48"
+          title="Parallax"
+          note="Layers shift with the pointer. Depth is just a number."
+        >
+          <Card className="span6">
+            <CardHead title="Parallax scene" right={<Badge>pointer</Badge>} />
+            <CardBody>
+              <ParallaxScene />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="scramble"
+          index="49"
+          title="Scramble"
+          note="Text scrambles on hover, then settles."
+        >
+          <Card className="span3">
+            <CardHead title="Scramble" />
+            <CardBody>
+              <ScrambleText text={SCRAMBLE_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="confetti"
+          index="50"
+          title="Confetti"
+          note="A burst of particles on click."
+        >
+          <Card className="span3">
+            <CardHead title="Confetti burst" />
+            <CardBody>
+              <ConfettiBurst />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="ripple"
+          index="51"
+          title="Ripple"
+          note="Ripples spread from the click point."
+        >
+          <Card className="span3">
+            <CardHead title="Ripple card" />
+            <CardBody>
+              <RippleCard />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="springbox"
+          index="52"
+          title="Spring"
+          note="A dot that springs toward the pointer."
+        >
+          <Card className="span6">
+            <CardHead title="Spring box" />
+            <CardBody>
+              <SpringBox />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="morph"
+          index="53"
+          title="Morph"
+          note="A shape that never stops morphing."
+        >
+          <Card className="span2">
+            <CardHead title="Morph shape" />
+            <CardBody>
+              <MorphShape />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="wave"
+          index="54"
+          title="Wave"
+          note="Text rides a wave."
+        >
+          <Card className="span3">
+            <CardHead title="Wave text" />
+            <CardBody>
+              <WaveText text={WAVE_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="ring"
+          index="55"
+          title="Ring"
+          note="An animated progress ring."
+        >
+          <Card className="span2">
+            <CardHead title="Progress ring" />
+            <CardBody>
+              <ProgressRing />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="47"
+          index="56"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

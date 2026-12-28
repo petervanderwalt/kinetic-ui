@@ -69,6 +69,14 @@ const GROUPS = {
   'wizard.jsx': 'Forms',
   'cropper.jsx': 'Media',
   'richtext.jsx': 'Dev tools',
+  'parallax.jsx': 'Motion',
+  'scramble.jsx': 'Motion',
+  'confetti.jsx': 'Motion',
+  'ripple.jsx': 'Motion',
+  'springbox.jsx': 'Motion',
+  'morph.jsx': 'Motion',
+  'wave.jsx': 'Motion',
+  'progressring.jsx': 'Widgets',
 }
 
 let notes = {}

@@ -3173,6 +3173,30 @@
    "blurb": "Audio waveform with a progress fill you can click to seek."
   },
   {
+   "name": "ConfettiBurst",
+   "file": "confetti.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "colors",
+     "def": "CONFETTI_COLORS",
+     "required": false
+    },
+    {
+     "name": "count",
+     "def": "32",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "FlipList",
    "file": "motionx.jsx",
    "group": "Motion",
@@ -3216,6 +3240,39 @@
    "blurb": "Button that pulls toward the pointer."
   },
   {
+   "name": "MorphShape",
+   "file": "morph.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "ParallaxScene",
+   "file": "parallax.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "layers",
+     "def": "PARALLAX_LAYERS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "PullToRefresh",
    "file": "pulltorefresh.jsx",
    "group": "Motion",
@@ -3238,6 +3295,44 @@
    ],
    "rest": false,
    "blurb": "Pull down to trigger a refresh."
+  },
+  {
+   "name": "RippleCard",
+   "file": "ripple.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "ScrambleText",
+   "file": "scramble.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "SCRAMBLE_TEXT",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "ScrollReveal",
@@ -3264,6 +3359,20 @@
    "blurb": "Fades in when scrolled into view."
   },
   {
+   "name": "SpringBox",
+   "file": "springbox.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "TiltCard",
    "file": "motionx.jsx",
    "group": "Motion",
@@ -3286,6 +3395,25 @@
    ],
    "rest": false,
    "blurb": "Card that tilts toward the pointer."
+  },
+  {
+   "name": "WaveText",
+   "file": "wave.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "WAVE_TEXT",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "Abacus",
@@ -4983,6 +5111,30 @@
    "blurb": "Segmented level meter with an optional peak."
   },
   {
+   "name": "ProgressRing",
+   "file": "progressring.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "value",
+     "def": "72",
+     "required": false
+    },
+    {
+     "name": "size",
+     "def": "92",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "Sparkline",
    "file": "widgets.jsx",
    "group": "Widgets",
@@ -5115,6 +5267,12 @@
    "file": "boards.jsx",
    "group": "Boards",
    "blurb": "Sample comment threads for CommentPins."
+  },
+  {
+   "name": "CONFETTI_COLORS",
+   "file": "confetti.jsx",
+   "group": "Motion",
+   "blurb": ""
   },
   {
    "name": "CROP_PRESETS",
@@ -5315,6 +5473,12 @@
    "blurb": "All 24 palettes with id, name, mode and group."
   },
   {
+   "name": "PARALLAX_LAYERS",
+   "file": "parallax.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "PIE_DATA",
    "file": "charts.jsx",
    "group": "Charts",
@@ -5387,6 +5551,12 @@
    "blurb": "Sample week events for ScheduleRow."
   },
   {
+   "name": "SCRAMBLE_TEXT",
+   "file": "scramble.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "STICKERS",
    "file": "boards.jsx",
    "group": "Boards",
@@ -5421,6 +5591,12 @@
    "file": "treemap.jsx",
    "group": "Charts",
    "blurb": "Sample data for Treemap."
+  },
+  {
+   "name": "WAVE_TEXT",
+   "file": "wave.jsx",
+   "group": "Motion",
+   "blurb": ""
   },
   {
    "name": "WIZARD_STEPS",

@@ -144,36 +144,9 @@
   color: var(--k-ink-faint);
 }
 
-/* cursor spotlight layer */
+/* cursor spotlight removed */
 .k-glow {
   position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-.k-glow::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  opacity: 0;
-  z-index: -1;
-  transition: opacity var(--k-mid) var(--k-ease);
-  background: radial-gradient(
-    130px circle at var(--k-mx, 50%) var(--k-my, 50%),
-    var(--k-sheen),
-    transparent 62%
-  );
-}
-.k-glow:hover::before {
-  opacity: 1;
-}
-.k-glow--ink::before {
-  background: radial-gradient(
-    180px circle at var(--k-mx, 50%) var(--k-my, 50%),
-    color-mix(in srgb, var(--k-accent) 11%, transparent),
-    transparent 68%
-  );
 }
 
 /* ---------- button ---------- */
@@ -12501,3 +12474,177 @@ textarea.k-input {
 .k-rte__sep { width: 1px; height: 18px; background: var(--k-line); margin: 0 4px; }
 .k-rte__editor { min-height: 120px; padding: 10px; outline: none; color: var(--k-ink); font-size: var(--k-fs); line-height: 1.5; }
 .k-rte__editor:focus { box-shadow: inset 0 0 0 1px var(--k-accent); }
+
+/* ---------- parallax ---------- */
+.k-parallax {
+  position: relative;
+  height: 180px;
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  border: 1px solid var(--k-line);
+  overflow: hidden;
+}
+.k-parallax__layer {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transition: transform 120ms var(--k-ease);
+  pointer-events: none;
+}
+.k-parallax__layer span {
+  font-size: var(--k-fs-sm);
+  color: var(--k-ink-soft);
+  padding: 4px 8px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+}
+.k-parallax__layer:nth-child(1) span { opacity: 0.5; }
+.k-parallax__layer:nth-child(3) span { font-weight: 600; }
+
+/* ---------- scramble ---------- */
+.k-scramble {
+  font-family: var(--k-mono);
+  font-size: var(--k-fs-lg);
+  cursor: default;
+  user-select: none;
+}
+
+/* ---------- confetti ---------- */
+.k-confetti {
+  position: relative;
+  min-height: 120px;
+}
+.k-confetti__stage {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.k-confetti__stage i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--c);
+  animation: k-confetti-fly 900ms var(--k-ease) forwards;
+  animation-delay: calc(var(--i) * 12ms);
+}
+@keyframes k-confetti-fly {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% {
+    transform: translate(
+      calc((var(--i) * 13px) - 200px),
+      calc((var(--i) * 7px) - 120px)
+    ) rotate(calc(var(--i) * 20deg)) scale(0.4);
+    opacity: 0;
+  }
+}
+
+/* ---------- ripple ---------- */
+.k-ripple {
+  position: relative;
+  min-height: 90px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+.k-ripple__wave {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--k-accent) 28%, transparent);
+  animation: k-ripple-wave 620ms var(--k-ease) forwards;
+  pointer-events: none;
+}
+@keyframes k-ripple-wave {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(22); opacity: 0; }
+}
+
+/* ---------- springbox ---------- */
+.k-springbox {
+  position: relative;
+  height: 160px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  overflow: hidden;
+}
+.k-springbox__dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--k-accent);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--k-accent) 40%, transparent);
+}
+
+/* ---------- morph ---------- */
+.k-morph {
+  width: 72px;
+  height: 72px;
+  background: var(--k-accent);
+  animation: k-morph 4s var(--k-ease) infinite;
+}
+@keyframes k-morph {
+  0% { border-radius: 50%; transform: rotate(0deg) scale(1); }
+  25% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; transform: rotate(90deg) scale(1.05); }
+  50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; transform: rotate(180deg) scale(0.95); }
+  75% { border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%; transform: rotate(270deg) scale(1.05); }
+  100% { border-radius: 50%; transform: rotate(360deg) scale(1); }
+}
+
+/* ---------- wave ---------- */
+.k-wave {
+  display: inline-flex;
+  gap: 0;
+  font-size: var(--k-fs-lg);
+  font-weight: 600;
+}
+.k-wave span {
+  display: inline-block;
+  animation: k-wave 1.4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 80ms);
+}
+@keyframes k-wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* ---------- progress ring ---------- */
+.k-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.k-ring svg { transform: rotate(-90deg); }
+.k-ring__track {
+  fill: none;
+  stroke: var(--k-line);
+  stroke-width: 6;
+}
+.k-ring__fill {
+  fill: none;
+  stroke: var(--k-accent);
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 600ms var(--k-ease);
+}
+.k-ring__label {
+  position: absolute;
+  font-size: var(--k-fs);
+  font-weight: 600;
+}
