@@ -2412,6 +2412,25 @@
    "blurb": "QR style block for a short value."
   },
   {
+   "name": "RichTextEditor",
+   "file": "richtext.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "value",
+     "def": "RTE_SAMPLE",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "SignaturePad",
    "file": "devtools.jsx",
    "group": "Dev tools",
@@ -2717,6 +2736,25 @@
    "blurb": "Tag entry with suggestions and backspace to remove."
   },
   {
+   "name": "Wizard",
+   "file": "wizard.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "steps",
+     "def": "WIZARD_STEPS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "MasonryGrid",
    "file": "layout.jsx",
    "group": "Layout",
@@ -2880,6 +2918,25 @@
    ],
    "rest": false,
    "blurb": "Arcade high score table with a coin action."
+  },
+  {
+   "name": "ImageCropper",
+   "file": "cropper.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "src",
+     "def": "'https://picsum.photos/seed/kinetic/640/420'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "Jukebox",
@@ -5060,6 +5117,12 @@
    "blurb": "Sample comment threads for CommentPins."
   },
   {
+   "name": "CROP_PRESETS",
+   "file": "cropper.jsx",
+   "group": "Media",
+   "blurb": ""
+  },
+  {
    "name": "DEFAULT_FONT",
    "file": "typography.js",
    "group": "Theme",
@@ -5300,6 +5363,12 @@
    "blurb": "Saved flows for RouteBay."
   },
   {
+   "name": "RTE_SAMPLE",
+   "file": "richtext.jsx",
+   "group": "Dev tools",
+   "blurb": ""
+  },
+  {
    "name": "SCALES",
    "file": "typography.js",
    "group": "Theme",
@@ -5352,6 +5421,12 @@
    "file": "treemap.jsx",
    "group": "Charts",
    "blurb": "Sample data for Treemap."
+  },
+  {
+   "name": "WIZARD_STEPS",
+   "file": "wizard.jsx",
+   "group": "Forms",
+   "blurb": ""
   },
   {
    "name": "WORKSPACE_VIEWS",

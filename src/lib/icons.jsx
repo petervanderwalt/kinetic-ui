@@ -218,3 +218,39 @@ export const Replace = (p) => (
     <path d="M4 8h10M11 5l3 3-3 3M20 16H10M13 13l-3 3 3 3" />
   </svg>
 )
+export const RotateCcw = (p) => (
+  <svg {...base} {...p}>
+    <path d="M4 12a8 8 0 1 0 2.3-5.7" />
+    <path d="M4 4v5h5" />
+  </svg>
+)
+export const Bold = (p) => (
+  <svg {...base} {...p}>
+    <path d="M7 4h6a3 3 0 0 1 0 6H7zM7 10h7a3 3 0 0 1 0 6H7z" />
+  </svg>
+)
+export const Italic = (p) => (
+  <svg {...base} {...p}>
+    <path d="M10 4h8M6 20h8M14 4l-4 16" />
+  </svg>
+)
+export const Underline = (p) => (
+  <svg {...base} {...p}>
+    <path d="M7 4v7a5 5 0 0 0 10 0V4M5 20h14" />
+  </svg>
+)
+export const Code = (p) => (
+  <svg {...base} {...p}>
+    <path d="M8 8l-4 4 4 4M16 8l4 4-4 4" />
+  </svg>
+)
+export const Link = (p) => (
+  <svg {...base} {...p}>
+    <path d="M10 14a3.5 3.5 0 0 0 5 0l3-3a3.5 3.5 0 0 0-5-5l-1 1M14 10a3.5 3.5 0 0 0-5 0l-3 3a3.5 3.5 0 0 0 5 5l1-1" />
+  </svg>
+)
+export const List = (p) => (
+  <svg {...base} {...p}>
+    <path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01" />
+  </svg>
+)

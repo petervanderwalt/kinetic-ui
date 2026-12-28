@@ -173,6 +173,12 @@ import {
   SkipLink,
   RibbonMenu,
   RIBBON_TABS,
+  Wizard,
+  WIZARD_STEPS,
+  ImageCropper,
+  CROP_PRESETS,
+  RichTextEditor,
+  RTE_SAMPLE,
 } from './lib/index.js'
 import {
   Plus,
@@ -500,7 +506,10 @@ function Demo() {
             ['41', 'Util', 'util'],
             ['42', 'A11y', 'a11y'],
             ['43', 'Ribbon', 'ribbon'],
-            ['44', 'Docs', 'docs'],
+            ['44', 'Wizard', 'wizard'],
+            ['45', 'Cropper', 'cropper'],
+            ['46', 'Rich text', 'richtext'],
+            ['47', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2663,8 +2672,50 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
-          id="docs"
+          id="wizard"
           index="44"
+          title="Wizard"
+          note="A multi-step flow with progress, back and next, and a done count."
+        >
+          <Card className="span6">
+            <CardHead title="Onboarding wizard" right={<Badge>4 steps</Badge>} />
+            <CardBody>
+              <Wizard steps={WIZARD_STEPS} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="cropper"
+          index="45"
+          title="Cropper"
+          note="Drag the frame, set aspect and zoom, then apply."
+        >
+          <Card className="span6">
+            <CardHead title="Image cropper" right={<Badge>drag frame</Badge>} />
+            <CardBody>
+              <ImageCropper />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="richtext"
+          index="46"
+          title="Rich text"
+          note="A formatting toolbar over a contenteditable surface."
+        >
+          <Card className="span6">
+            <CardHead title="Editor" right={<Badge>toolbar</Badge>} />
+            <CardBody>
+              <RichTextEditor />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="docs"
+          index="47"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

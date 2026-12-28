@@ -66,6 +66,9 @@ const GROUPS = {
   'printview.jsx': 'Dev tools',
   'a11y.jsx': 'Core',
   'ribbonmenu.jsx': 'Core',
+  'wizard.jsx': 'Forms',
+  'cropper.jsx': 'Media',
+  'richtext.jsx': 'Dev tools',
 }
 
 let notes = {}
