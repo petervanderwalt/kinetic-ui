@@ -127,7 +127,15 @@ export const MASONRY_ITEMS = [
 export function MasonryGrid({ items = MASONRY_ITEMS, columns = 3, gap = 8, className }) {
   const cols = Array.from({ length: columns }, () => [])
   items.forEach((it, i) => {
-    const target = cols.reduce((a, b, idx) => (cols[a].reduce((s, x) => s + x.h, 0) <= cols[b].reduce((s, x) => s + x.h, 0) ? a : b), 0)
+    let target = 0
+    let minH = Infinity
+    cols.forEach((col, idx) => {
+      const h = col.reduce((s, x) => s + x.h, 0)
+      if (h < minH) {
+        minH = h
+        target = idx
+      }
+    })
     cols[target].push({ ...it, i })
   })
   return (
