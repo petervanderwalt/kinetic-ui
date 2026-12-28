@@ -2714,9 +2714,7 @@ export default function App() {
   return (
     <div className="k-scope">
       <ThemeProvider defaultPalette="indigo">
-        <ToastProvider>
-          <Demo />
-        </ToastProvider>
+        <div>HELLO TEST</div>
       </ThemeProvider>
     </div>
   )
