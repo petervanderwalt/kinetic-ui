@@ -214,6 +214,16 @@ import {
   GradientText,
   GRADIENT_TEXT,
   NumberTicker,
+  FileBrowser,
+  FILE_TREE,
+  WeekCalendar,
+  WEEK_EVENTS,
+  TourBuilder,
+  TOUR_BUILDER_STEPS,
+  ChatInput,
+  ColorWheel,
+  Gantt,
+  GANTT_TASKS,
 } from './lib/index.js'
 import {
   Plus,
@@ -568,7 +578,13 @@ function Demo() {
             ['71', 'Orbit', 'orbit'],
             ['72', 'Gradtext', 'gradtext'],
             ['73', 'Ticker', 'ticker'],
-            ['74', 'Docs', 'docs'],
+            ['75', 'Files', 'files'],
+            ['76', 'Weekcal', 'weekcal'],
+            ['77', 'Tourbld', 'tourbld'],
+            ['78', 'Chatin', 'chatin'],
+            ['79', 'Colorwh', 'colorwh'],
+            ['80', 'Gantt', 'gantt'],
+            ['81', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -3109,8 +3125,92 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="files"
+          index="75"
+          title="Files"
+          note="An expandable file tree."
+        >
+          <Card className="span3">
+            <CardHead title="File browser" />
+            <CardBody>
+              <FileBrowser />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="weekcal"
+          index="76"
+          title="Weekcal"
+          note="A seven-day calendar."
+        >
+          <Card className="span6">
+            <CardHead title="Week calendar" />
+            <CardBody>
+              <WeekCalendar />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="tourbld"
+          index="77"
+          title="Tourbld"
+          note="Build a tour step by step."
+        >
+          <Card className="span3">
+            <CardHead title="Tour builder" />
+            <CardBody>
+              <TourBuilder />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="chatin"
+          index="78"
+          title="Chatin"
+          note="A composer with attachments."
+        >
+          <Card className="span3">
+            <CardHead title="Chat input" />
+            <CardBody>
+              <ChatInput />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="colorwh"
+          index="79"
+          title="Colorwh"
+          note="A color wheel."
+        >
+          <Card className="span2">
+            <CardHead title="Color wheel" />
+            <CardBody>
+              <ColorWheel />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="gantt"
+          index="80"
+          title="Gantt"
+          note="Tasks on a timeline."
+        >
+          <Card className="span6">
+            <CardHead title="Gantt" />
+            <CardBody>
+              <Gantt />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="74"
+          index="81"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

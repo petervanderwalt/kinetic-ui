@@ -12987,3 +12987,171 @@ textarea.k-input {
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
+
+/* ---------- filebrowser ---------- */
+.k-filebrowser {
+  font-size: var(--k-fs-sm);
+  font-family: var(--k-mono);
+}
+.k-filebrowser__row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 2px 0;
+  cursor: pointer;
+  color: var(--k-ink);
+  font: inherit;
+}
+.k-filebrowser__row:hover { color: var(--k-accent); }
+
+/* ---------- weekcal ---------- */
+.k-weekcal {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+.k-weekcal__col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 80px;
+  padding: 6px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface-2);
+}
+.k-weekcal__head {
+  font-size: var(--k-fs-xs);
+  color: var(--k-ink-faint);
+  font-weight: 600;
+}
+.k-weekcal__evt {
+  font-size: var(--k-fs-micro);
+  padding: 2px 4px;
+  border-radius: 3px;
+  background: var(--k-accent-soft);
+  color: var(--k-accent-deep);
+}
+
+/* ---------- tourbuilder ---------- */
+.k-tourbuilder {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.k-tourbuilder__list { display: flex; flex-direction: column; gap: 4px; }
+.k-tourbuilder__step {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  font-size: var(--k-fs-sm);
+}
+.k-tourbuilder__step button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--k-ink-faint);
+}
+.k-tourbuilder__add { display: flex; gap: 6px; }
+.k-tourbuilder__add input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  font-size: var(--k-fs-sm);
+}
+.k-tourbuilder__add button {
+  padding: 6px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: pointer;
+  font-size: var(--k-fs-sm);
+}
+
+/* ---------- chatinput ---------- */
+.k-chatinput {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.k-chatinput__files { display: flex; gap: 4px; flex-wrap: wrap; }
+.k-chatinput__chip {
+  font-size: var(--k-fs-xs);
+  padding: 2px 6px;
+  border-radius: var(--k-r);
+  background: var(--k-surface-2);
+  border: 1px solid var(--k-line);
+}
+.k-chatinput__row { display: flex; gap: 6px; align-items: flex-end; }
+.k-chatinput__row button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface-2);
+  cursor: pointer;
+}
+.k-chatinput__row textarea {
+  flex: 1;
+  border: none;
+  resize: none;
+  font-size: var(--k-fs-sm);
+  font-family: inherit;
+  background: transparent;
+  outline: none;
+}
+
+/* ---------- colorwheel ---------- */
+.k-colorwheel {
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.k-colorwheel__disk {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+.k-colorwheel__hole {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 30%;
+  height: 30%;
+  margin: -15% 0 0 -15%;
+  border-radius: 50%;
+  background: var(--k-surface);
+  border: 1px solid var(--k-line);
+}
+
+/* ---------- gantt ---------- */
+.k-gantt { display: flex; flex-direction: column; gap: 8px; }
+.k-gantt__row { display: flex; align-items: center; gap: 8px; }
+.k-gantt__name { width: 60px; font-size: var(--k-fs-sm); }
+.k-gantt__track {
+  position: relative;
+  flex: 1;
+  height: 18px;
+  background: var(--k-surface-2);
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+}
+.k-gantt__bar {
+  position: absolute;
+  top: 2px;
+  height: 14px;
+  background: var(--k-accent);
+  border-radius: 3px;
+  opacity: 0.8;
+}

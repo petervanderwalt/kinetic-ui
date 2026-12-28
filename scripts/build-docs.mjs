@@ -93,6 +93,12 @@ const GROUPS = {
   'orbit.jsx': 'Motion',
   'gradienttext.jsx': 'Motion',
   'numberticker.jsx': 'Widgets',
+  'filebrowser.jsx': 'Data',
+  'weekcalendar.jsx': 'Time',
+  'tourbuilder.jsx': 'Forms',
+  'chatinput.jsx': 'Chat',
+  'colorwheel.jsx': 'Widgets',
+  'gantt.jsx': 'Charts',
 }
 
 let notes = {}

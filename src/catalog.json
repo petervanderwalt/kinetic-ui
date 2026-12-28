@@ -514,6 +514,30 @@
    "blurb": "Funnel of stages with drop-off percent."
   },
   {
+   "name": "Gantt",
+   "file": "gantt.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "tasks",
+     "def": "GANTT_TASKS",
+     "required": false
+    },
+    {
+     "name": "weeks",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "HeatmapGrid",
    "file": "heatmap.jsx",
    "group": "Charts",
@@ -677,6 +701,20 @@
    ],
    "rest": false,
    "blurb": "Treemap of values as sized rectangles."
+  },
+  {
+   "name": "ChatInput",
+   "file": "chatinput.jsx",
+   "group": "Chat",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "ChatMessage",
@@ -2114,6 +2152,25 @@
    "blurb": "Sortable, selectable table with paging."
   },
   {
+   "name": "FileBrowser",
+   "file": "filebrowser.jsx",
+   "group": "Data",
+   "props": [
+    {
+     "name": "tree",
+     "def": "FILE_TREE",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "FilterChips",
    "file": "datagrid.jsx",
    "group": "Data",
@@ -2753,6 +2810,25 @@
    ],
    "rest": false,
    "blurb": "Tag entry with suggestions and backspace to remove."
+  },
+  {
+   "name": "TourBuilder",
+   "file": "tourbuilder.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "steps",
+     "def": "TOUR_BUILDER_STEPS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "Wizard",
@@ -5212,6 +5288,25 @@
    "blurb": "Week grid with events placed by day and hour."
   },
   {
+   "name": "WeekCalendar",
+   "file": "weekcalendar.jsx",
+   "group": "Time",
+   "props": [
+    {
+     "name": "events",
+     "def": "WEEK_EVENTS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "ActionTile",
    "file": "widgets.jsx",
    "group": "Widgets",
@@ -5254,6 +5349,25 @@
    ],
    "rest": false,
    "blurb": "Big icon button tile with a label, a hint and a shortcut key."
+  },
+  {
+   "name": "ColorWheel",
+   "file": "colorwheel.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "size",
+     "def": "120",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "CopyField",
@@ -5663,6 +5777,12 @@
    "blurb": "Names and notes for the built-in sound cues."
   },
   {
+   "name": "FILE_TREE",
+   "file": "filebrowser.jsx",
+   "group": "Data",
+   "blurb": ""
+  },
+  {
    "name": "FILTERS",
    "file": "datagrid.jsx",
    "group": "Data",
@@ -5685,6 +5805,12 @@
    "file": "funnelchart.jsx",
    "group": "Charts",
    "blurb": "Sample stages for FunnelChart."
+  },
+  {
+   "name": "GANTT_TASKS",
+   "file": "gantt.jsx",
+   "group": "Charts",
+   "blurb": ""
   },
   {
    "name": "GRADIENT_TEXT",
@@ -5909,6 +6035,12 @@
    "blurb": "Sample rows for Timeline."
   },
   {
+   "name": "TOUR_BUILDER_STEPS",
+   "file": "tourbuilder.jsx",
+   "group": "Forms",
+   "blurb": ""
+  },
+  {
    "name": "TOUR_STEPS",
    "file": "workspace.jsx",
    "group": "Other",
@@ -5942,6 +6074,12 @@
    "name": "WAVE_TEXT",
    "file": "wave.jsx",
    "group": "Motion",
+   "blurb": ""
+  },
+  {
+   "name": "WEEK_EVENTS",
+   "file": "weekcalendar.jsx",
+   "group": "Time",
    "blurb": ""
   },
   {
