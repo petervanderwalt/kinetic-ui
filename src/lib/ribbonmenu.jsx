@@ -1,5 +1,23 @@
 import React, { useState } from 'react'
 import { cx } from './motion.js'
+import {
+  File,
+  Folder,
+  Save,
+  Image,
+  Table,
+  ChartBar,
+  Scissors,
+  Clipboard,
+  Search,
+  Replace,
+  ZoomIn,
+  ZoomOut,
+  Ruler,
+  Guides,
+  Plus,
+  Copy,
+} from './icons.jsx'
 
 export function RibbonMenu({ tabs = [], defaultTab, onChange, onStatic, className }) {
   const initial = defaultTab || (tabs.find((t) => !t.disabled)?.id ?? tabs[0]?.id)
@@ -181,9 +199,9 @@ export const RIBBON_TABS = [
       {
         title: 'File',
         items: [
-          { label: 'New', icon: '📄', type: 'button' },
-          { label: 'Open', icon: '📁', type: 'button' },
-          { label: 'Save', icon: '💾', type: 'button' },
+          { label: 'New', icon: <File width={16} height={16} />, type: 'button' },
+          { label: 'Open', icon: <Folder width={16} height={16} />, type: 'button' },
+          { label: 'Save', icon: <Save width={16} height={16} />, type: 'button' },
         ],
       },
       {
@@ -198,14 +216,13 @@ export const RIBBON_TABS = [
       {
         title: 'Insert',
         items: [
-          {
-            label: 'Picture',
-            icon: '🖼',
+          { label: 'Picture',
+            icon: <Image width={16} height={16} />,
             type: 'button',
             items: [{ label: 'From file' }, { label: 'From web' }, { label: 'Screenshot' }],
           },
-          { label: 'Table', icon: '▦', type: 'button' },
-          { label: 'Chart', icon: '📊', type: 'button' },
+          { label: 'Table', icon: <Table width={16} height={16} />, type: 'button' },
+          { label: 'Chart', icon: <ChartBar width={16} height={16} />, type: 'button' },
         ],
       },
     ],
@@ -217,16 +234,16 @@ export const RIBBON_TABS = [
       {
         title: 'Clipboard',
         items: [
-          { label: 'Cut', icon: '✂', type: 'button' },
-          { label: 'Copy', icon: '📋', type: 'button' },
-          { label: 'Paste', icon: '📌', type: 'button', split: true, items: [{ label: 'Paste as text' }, { label: 'Paste special' }] },
+          { label: 'Cut', icon: <Scissors width={16} height={16} />, type: 'button' },
+          { label: 'Copy', icon: <Copy width={16} height={16} />, type: 'button' },
+          { label: 'Paste', icon: <Clipboard width={16} height={16} />, type: 'button', split: true, items: [{ label: 'Paste as text' }, { label: 'Paste special' }] },
         ],
       },
       {
         title: 'Find',
         items: [
-          { label: 'Find', icon: '🔍', type: 'button' },
-          { label: 'Replace', icon: '🔁', type: 'button' },
+          { label: 'Find', icon: <Search width={16} height={16} />, type: 'button' },
+          { label: 'Replace', icon: <Replace width={16} height={16} />, type: 'button' },
         ],
       },
     ],
@@ -238,17 +255,17 @@ export const RIBBON_TABS = [
       {
         title: 'Zoom',
         items: [
-          { label: 'Zoom in', icon: '➕', type: 'icon' },
-          { label: 'Zoom out', icon: '➖', type: 'icon' },
+          { label: 'Zoom in', icon: <ZoomIn width={16} height={16} />, type: 'icon' },
+          { label: 'Zoom out', icon: <ZoomOut width={16} height={16} />, type: 'icon' },
           { label: '100%', icon: '1:1', type: 'icon' },
         ],
       },
       {
         title: 'Layout',
         items: [
-          { label: 'Ruler', icon: '📏', type: 'tool' },
+          { label: 'Ruler', icon: <Ruler width={16} height={16} />, type: 'tool' },
           { label: 'Grid', icon: '#', type: 'tool' },
-          { label: 'Guides', icon: '📐', type: 'tool' },
+          { label: 'Guides', icon: <Guides width={16} height={16} />, type: 'tool' },
         ],
       },
     ],

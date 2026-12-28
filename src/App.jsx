@@ -2665,7 +2665,7 @@ setSound(false)           // mute everything`}</pre>
           title="Ribbon"
           note="MetroUI-style ribbon menu with tabs, groups and buttons."
         >
-          <Card className="span2">
+          <Card className="span6">
             <CardHead title="Ribbon menu" right={<Badge>tabs</Badge>} />
             <CardBody>
               <RibbonMenu tabs={RIBBON_TABS} />

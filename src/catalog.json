@@ -1486,6 +1486,40 @@
    "blurb": "Linear progress bar; set indeterminate for a moving stripe."
   },
   {
+   "name": "RibbonMenu",
+   "file": "ribbonmenu.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "tabs",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "defaultTab",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onStatic",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "MetroUI-style ribbon menu with tabs, groups and buttons."
+  },
+  {
    "name": "SearchInput",
    "file": "Inputs.jsx",
    "group": "Core",
@@ -5240,6 +5274,12 @@
    "file": "rangeslider.jsx",
    "group": "Forms",
    "blurb": "Default range for RangeSlider."
+  },
+  {
+   "name": "RIBBON_TABS",
+   "file": "ribbonmenu.jsx",
+   "group": "Core",
+   "blurb": "Sample tabs for RibbonMenu."
   },
   {
    "name": "ROUTE_LINKS",
