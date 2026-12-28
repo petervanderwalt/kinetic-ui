@@ -12447,7 +12447,8 @@ textarea.k-input {
 .k-ribbon__btn--icon { min-width: 28px; }
 .k-ribbon__btn--tool { min-width: 24px; padding: 2px 4px; }
 .k-ribbon__btn--drop { }
-.k-ribbon__icon { font-size: 16px; line-height: 1; }
+.k-ribbon__icon { font-size: 16px; line-height: 1; display: inline-flex; align-items: center; }
+.k-ribbon__icon svg { display: block; }
 .k-ribbon__caption { font-size: 10px; }
 .k-ribbon__caret { font-size: 9px; margin-left: 2px; }
 .k-ribbon__split { display: inline-flex; position: relative; }
