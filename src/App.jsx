@@ -144,6 +144,33 @@ import {
   ThemeLink,
   playCue,
   FEEL_CUES,
+  SplitPane,
+  VirtualList,
+  MasonryGrid,
+  Combobox,
+  ColorPicker,
+  RangeSlider,
+  MentionInput,
+  RadialChart,
+  FunnelChart,
+  HeatmapGrid,
+  Treemap,
+  NotificationCenter,
+  BottomSheet,
+  PullToRefresh,
+  ScrollReveal,
+  TiltCard,
+  MagneticButton,
+  FlipList,
+  CodeBlock,
+  Markdown,
+  Lightbox,
+  ClipboardButton,
+  FullscreenToggle,
+  PrintView,
+  FocusTrap,
+  LiveRegion,
+  SkipLink,
 } from './lib/index.js'
 import {
   Plus,
@@ -392,6 +419,13 @@ function Demo() {
   const [calDay, setCalDay] = useState('2026-12-27')
   const [due, setDue] = useState('2026-12-27')
   const [review, setReview] = useState('2027-01-08')
+  const [combo, setCombo] = useState('indigo')
+  const [swatch, setSwatch] = useState('#4f46e5')
+  const [range, setRange] = useState([24, 76])
+  const [sheet, setSheet] = useState(false)
+  const [light, setLight] = useState(false)
+  const [liveMsg, setLiveMsg] = useState('Ready')
+  const bigRef = useRef(null)
 
   useEffect(() => {
     const onKey = (e) => {
@@ -456,6 +490,14 @@ function Demo() {
             ['32', 'Feel', 'feel'],
             ['33', 'Brand', 'brand'],
             ['34', 'Docs', 'docs'],
+            ['35', 'Layout', 'layout'],
+            ['36', 'Fields+', 'fields2'],
+            ['37', 'Charts+', 'charts2'],
+            ['38', 'Notify', 'notify'],
+            ['39', 'Feel+', 'motion2'],
+            ['40', 'Content', 'content'],
+            ['41', 'Util', 'util'],
+            ['42', 'A11y', 'a11y'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2299,6 +2341,321 @@ setSound(false)           // mute everything`}</pre>
           </div>
         </Section>
 
+        <Section
+          id="layout"
+          index="35"
+          title="Layout"
+          note="A split pane with a draggable divider, a windowed list that keeps long data light, and a masonry grid that balances columns."
+        >
+          <Card className="span3">
+            <CardHead title="Split pane" right={<Badge>drag divider</Badge>} />
+            <CardBody>
+              <div style={{ height: 180 }}>
+                <SplitPane>
+                  <div className="stack stack--tight" style={{ padding: 8 }}>
+                    <span className="k-label">Files</span>
+                    <span className="muted">draw.jsx</span>
+                    <span className="muted">charts.jsx</span>
+                    <span className="muted">layout.jsx</span>
+                  </div>
+                  <div className="stack stack--tight" style={{ padding: 8 }}>
+                    <span className="k-label">Preview</span>
+                    <span className="muted">Drag the divider to resize.</span>
+                  </div>
+                </SplitPane>
+              </div>
+            </CardBody>
+          </Card>
+
+          <Card className="span3">
+            <CardHead title="Virtual list" right={<Badge tone="accent">1,000 rows</Badge>} />
+            <CardBody>
+              <VirtualList
+                items={Array.from({ length: 1000 }, (_, i) => `Row ${i + 1} · orbit sync`)}
+                itemHeight={28}
+                height={180}
+                renderItem={(it) => (
+                  <div className="activity" style={{ height: 28 }}>
+                    <span className="activity__text">{it}</span>
+                  </div>
+                )}
+              />
+            </CardBody>
+          </Card>
+
+          <Card className="span6">
+            <CardHead title="Masonry" right={<Badge>8 items · 3 cols</Badge>} />
+            <CardBody>
+              <MasonryGrid />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="fields2"
+          index="36"
+          title="Fields+"
+          note="A searchable dropdown, a colour picker, a two-thumb range slider and an input that mentions people."
+        >
+          <Card className="span2">
+            <CardHead title="Combobox" right={<Badge>{combo}</Badge>} />
+            <CardBody>
+              <Combobox value={combo} onChange={setCombo} />
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Color picker" right={<Badge>{swatch}</Badge>} />
+            <CardBody>
+              <ColorPicker value={swatch} onChange={setSwatch} />
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Range slider" right={<Badge>{range[0]} – {range[1]}</Badge>} />
+            <CardBody>
+              <RangeSlider value={range} onChange={setRange} />
+            </CardBody>
+          </Card>
+
+          <Card className="span6">
+            <CardHead title="Mentions" right={<Badge>type @</Badge>} />
+            <CardBody>
+              <MentionInput />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="charts2"
+          index="37"
+          title="Charts+"
+          note="Radial rings, a funnel with drop-off, a value heatmap and a treemap. All drawn with SVG or CSS and the active tokens."
+        >
+          <Card className="span2">
+            <CardHead title="Radial" right={<Badge>4 rings</Badge>} />
+            <CardBody className="row" style={{ justifyContent: 'center' }}>
+              <RadialChart />
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Funnel" right={<Badge>4 stages</Badge>} />
+            <CardBody>
+              <FunnelChart />
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Heatmap" right={<Badge>8 × 12</Badge>} />
+            <CardBody>
+              <HeatmapGrid />
+            </CardBody>
+          </Card>
+
+          <Card className="span6">
+            <CardHead title="Treemap" right={<Badge tone="lime">6 blocks</Badge>} />
+            <CardBody>
+              <Treemap />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="notify"
+          index="38"
+          title="Notify"
+          note="A notification list with unread marks, a bottom sheet for phone layouts and a pull-to-refresh wrapper."
+        >
+          <Card className="span3">
+            <CardHead title="Notification center" right={<Badge tone="accent">2 unread</Badge>} />
+            <CardBody>
+              <NotificationCenter />
+            </CardBody>
+          </Card>
+
+          <Card className="span3">
+            <CardHead title="Bottom sheet" right={<Badge>tap to open</Badge>} />
+            <CardBody className="stack stack--tight">
+              <span className="muted">A panel that slides up from the bottom of the screen. Escape or the backdrop closes it.</span>
+              <Button size="sm" onClick={() => setSheet(true)}>
+                Open sheet
+              </Button>
+            </CardBody>
+          </Card>
+
+          <Card className="span6">
+            <CardHead title="Pull to refresh" right={<Badge>touch</Badge>} />
+            <CardBody>
+              <PullToRefresh>
+                <div className="stack stack--tight">
+                  <span className="muted">Pull down on a touch screen to refresh. On a mouse it does nothing.</span>
+                  <KeyValue rows={[
+                    { k: 'Last sync', v: '2 min ago', mono: true },
+                    { k: 'Source', v: 'edge fra1' },
+                  ]} />
+                </div>
+              </PullToRefresh>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="motion2"
+          index="39"
+          title="Feel+"
+          note="Scroll reveal, a tilt card, a magnetic button and a flip list. Small motion that answers the pointer."
+        >
+          <Card className="span2">
+            <CardHead title="Scroll reveal" right={<Badge>in view</Badge>} />
+            <CardBody>
+              <ScrollReveal>
+                <Card>
+                  <CardBody>
+                    <span className="muted">This card fades and rises when it enters the viewport.</span>
+                  </CardBody>
+                </Card>
+              </ScrollReveal>
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Tilt card" right={<Badge>pointer</Badge>} />
+            <CardBody>
+              <TiltCard>
+                <Card>
+                  <CardBody className="stack stack--tight">
+                    <span className="k-label">Move the pointer</span>
+                    <span className="muted">The card turns toward the cursor.</span>
+                  </CardBody>
+                </Card>
+              </TiltCard>
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Magnetic button" />
+            <CardBody className="row" style={{ justifyContent: 'center' }}>
+              <MagneticButton>Pull me</MagneticButton>
+            </CardBody>
+          </Card>
+
+          <Card className="span6">
+            <CardHead title="Flip list" right={<Badge>move ↑ ↓</Badge>} />
+            <CardBody>
+              <FlipList />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="content"
+          index="40"
+          title="Content"
+          note="A code block with line numbers and copy, a small markdown renderer and an image lightbox."
+        >
+          <Card className="span3">
+            <CardHead title="Code block" right={<Badge>copy</Badge>} />
+            <CardBody>
+              <CodeBlock />
+            </CardBody>
+          </Card>
+
+          <Card className="span3">
+            <CardHead title="Markdown" right={<Badge>tiny</Badge>} />
+            <CardBody>
+              <Markdown />
+            </CardBody>
+          </Card>
+
+          <Card className="span6">
+            <CardHead title="Lightbox" right={<Badge>click to open</Badge>} />
+            <CardBody>
+              <Button size="sm" onClick={() => setLight(true)}>
+                View image
+              </Button>
+              <Lightbox
+                open={light}
+                onClose={() => setLight(false)}
+                alt="Brand surface"
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3Crect width='320' height='180' fill='%234f46e5'/%3E%3Ctext x='160' y='95' font-size='18' text-anchor='middle' fill='white'%3EKinetic UI%3C/text%3E%3C/svg%3E"
+              />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="util"
+          index="41"
+          title="Util"
+          note="A clipboard button and hook, a fullscreen toggle and a print view."
+        >
+          <Card className="span2">
+            <CardHead title="Clipboard" right={<Badge>copy</Badge>} />
+            <CardBody>
+              <ClipboardButton value="npm i kinetic-ui" label="Copy install" />
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Fullscreen" right={<Badge>toggle</Badge>} />
+            <CardBody>
+              <div ref={bigRef}>
+                <FullscreenToggle targetRef={bigRef} />
+              </div>
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Print view" right={<Badge>print</Badge>} />
+            <CardBody>
+              <PrintView title="Kinetic report">
+                <span className="muted">A print-friendly block with a print button.</span>
+              </PrintView>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="a11y"
+          index="42"
+          title="A11y"
+          note="A focus trap, a screen-reader live region and a skip link. Small helpers for keyboard and assistive tech users."
+        >
+          <Card className="span2">
+            <CardHead title="Focus trap" right={<Badge>tab</Badge>} />
+            <CardBody>
+              <FocusTrap>
+                <div className="stack stack--tight">
+                  <Button size="sm">First</Button>
+                  <Button size="sm">Second</Button>
+                  <Button size="sm">Third</Button>
+                </div>
+              </FocusTrap>
+              <span className="muted">Tab keeps focus inside this card.</span>
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Live region" right={<Badge>polite</Badge>} />
+            <CardBody className="stack stack--tight">
+              <Button size="sm" onClick={() => setLiveMsg(`Saved at ${new Date().toLocaleTimeString()}`)}>
+                Announce save
+              </Button>
+              <LiveRegion message={liveMsg} />
+              <span className="muted">Screen readers announce the message when it changes.</span>
+            </CardBody>
+          </Card>
+
+          <Card className="span2">
+            <CardHead title="Skip link" right={<Badge>tab</Badge>} />
+            <CardBody>
+              <SkipLink href="#layout" />
+              <span className="muted">It shows only when it gets keyboard focus.</span>
+            </CardBody>
+          </Card>
+        </Section>
+
         <footer className="foot">
           <div className="row">
             <span className="brand__mark brand__mark--sm">
@@ -2334,6 +2691,13 @@ setSound(false)           // mute everything`}</pre>
           Close panel
         </Button>
       </Drawer>
+
+      <BottomSheet open={sheet} onClose={() => setSheet(false)} title="Build 48">
+        <span className="muted">All 6 checks passed 2 min ago.</span>
+        <Button size="sm" onClick={() => setSheet(false)}>
+          Close sheet
+        </Button>
+      </BottomSheet>
 
       <CommandPalette
         open={cmd}

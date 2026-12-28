@@ -471,6 +471,59 @@
    "blurb": "Donut or pie chart (set hole to 0). Hover a slice for a tooltip."
   },
   {
+   "name": "FunnelChart",
+   "file": "funnelchart.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "stages",
+     "def": "FUNNEL_STAGES",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "160",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Funnel of stages with drop-off percent."
+  },
+  {
+   "name": "HeatmapGrid",
+   "file": "heatmap.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "rows",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "cols",
+     "def": "12",
+     "required": false
+    },
+    {
+     "name": "seed",
+     "def": "9",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Grid of cells shaded by value."
+  },
+  {
    "name": "LineChart",
    "file": "charts.jsx",
    "group": "Charts",
@@ -520,6 +573,30 @@
    "blurb": "Line chart with an optional area fill. Hover for a crosshair and a tooltip."
   },
   {
+   "name": "RadialChart",
+   "file": "radialchart.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "data",
+     "def": "RADIAL_DATA",
+     "required": false
+    },
+    {
+     "name": "size",
+     "def": "140",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Radial chart that shows several values as rings."
+  },
+  {
    "name": "ScatterPlot",
    "file": "charts.jsx",
    "group": "Charts",
@@ -562,6 +639,25 @@
    ],
    "rest": false,
    "blurb": "Scatter plot with an optional trend line."
+  },
+  {
+   "name": "Treemap",
+   "file": "treemap.jsx",
+   "group": "Charts",
+   "props": [
+    {
+     "name": "data",
+     "def": "TREEMAP_DATA",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Treemap of values as sized rectangles."
   },
   {
    "name": "ChatMessage",
@@ -1121,6 +1217,30 @@
    "blurb": "Checkbox with an optional label and a drawn tick."
   },
   {
+   "name": "ClipboardButton",
+   "file": "clipboard.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "value",
+     "def": "''",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Copy'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Button that copies a value and shows copied."
+  },
+  {
    "name": "Field",
    "file": "Inputs.jsx",
    "group": "Core",
@@ -1153,6 +1273,54 @@
    ],
    "rest": false,
    "blurb": "Label, hint and spacing around one input."
+  },
+  {
+   "name": "FocusTrap",
+   "file": "a11y.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "active",
+     "def": "true",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Keeps Tab focus inside its children."
+  },
+  {
+   "name": "FullscreenToggle",
+   "file": "fullscreen.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "targetRef",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "label",
+     "def": "'Fullscreen'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Button that toggles fullscreen on a target."
   },
   {
    "name": "IconButton",
@@ -1244,6 +1412,30 @@
    ],
    "rest": true,
    "blurb": "Small uppercase label."
+  },
+  {
+   "name": "LiveRegion",
+   "file": "a11y.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "message",
+     "def": "''",
+     "required": false
+    },
+    {
+     "name": "politeness",
+     "def": "'polite'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Screen-reader live region for status text."
   },
   {
    "name": "Menu",
@@ -1353,6 +1545,30 @@
    ],
    "rest": true,
    "blurb": "Styled native select."
+  },
+  {
+   "name": "SkipLink",
+   "file": "a11y.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "href",
+     "def": "'#main'",
+     "required": false
+    },
+    {
+     "name": "label",
+     "def": "'Skip to content'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Link that skips to main content."
   },
   {
    "name": "Slider",
@@ -1990,6 +2206,30 @@
    "blurb": "Nested file tree with expandable folders."
   },
   {
+   "name": "CodeBlock",
+   "file": "codeblock.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "code",
+     "def": "CODE_SAMPLE",
+     "required": false
+    },
+    {
+     "name": "lang",
+     "def": "'jsx'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Code block with line numbers and copy."
+  },
+  {
    "name": "CompareSlider",
    "file": "devtools.jsx",
    "group": "Dev tools",
@@ -2076,6 +2316,49 @@
    "blurb": "Scrolling log lines with a level filter."
   },
   {
+   "name": "Markdown",
+   "file": "markdown.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "source",
+     "def": "MD_SAMPLE",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Small markdown renderer for headings, lists, code and quotes."
+  },
+  {
+   "name": "PrintView",
+   "file": "printview.jsx",
+   "group": "Dev tools",
+   "props": [
+    {
+     "name": "title",
+     "def": "'Report'",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Print-friendly wrapper with a print button."
+  },
+  {
    "name": "QrBlock",
    "file": "devtools.jsx",
    "group": "Dev tools",
@@ -2109,6 +2392,74 @@
    "blurb": "Canvas you draw a signature on; clear and export."
   },
   {
+   "name": "ColorPicker",
+   "file": "colorpicker.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "value",
+     "def": "'#4f46e5'",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "alpha",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "onAlpha",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Swatches, hex field and alpha slider."
+  },
+  {
+   "name": "Combobox",
+   "file": "combobox.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "options",
+     "def": "COMBO_OPTIONS",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "placeholder",
+     "def": "'Search…'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Searchable dropdown with keyboard navigation."
+  },
+  {
    "name": "Dropzone",
    "file": "formx.jsx",
    "group": "Forms",
@@ -2136,6 +2487,40 @@
    ],
    "rest": false,
    "blurb": "Drag or browse to add files, up to max files."
+  },
+  {
+   "name": "MentionInput",
+   "file": "mention.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "people",
+     "def": "MENTION_PEOPLE",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "placeholder",
+     "def": "'Write a note… use @ to mention'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Textarea that opens a mention picker on @."
   },
   {
    "name": "OtpField",
@@ -2189,6 +2574,50 @@
    ],
    "rest": false,
    "blurb": "Password field with a strength meter."
+  },
+  {
+   "name": "RangeSlider",
+   "file": "rangeslider.jsx",
+   "group": "Forms",
+   "props": [
+    {
+     "name": "min",
+     "def": "0",
+     "required": false
+    },
+    {
+     "name": "max",
+     "def": "100",
+     "required": false
+    },
+    {
+     "name": "value",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "defaultValue",
+     "def": "RANGE_DEFAULT",
+     "required": false
+    },
+    {
+     "name": "onChange",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "step",
+     "def": "1",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Slider with two thumbs for a min and max."
   },
   {
    "name": "Rating",
@@ -2252,6 +2681,113 @@
    ],
    "rest": false,
    "blurb": "Tag entry with suggestions and backspace to remove."
+  },
+  {
+   "name": "MasonryGrid",
+   "file": "layout.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "items",
+     "def": "MASONRY_ITEMS",
+     "required": false
+    },
+    {
+     "name": "columns",
+     "def": "3",
+     "required": false
+    },
+    {
+     "name": "gap",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Masonry layout that balances columns by height."
+  },
+  {
+   "name": "SplitPane",
+   "file": "layout.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "direction",
+     "def": "'horizontal'",
+     "required": false
+    },
+    {
+     "name": "defaultSizes",
+     "def": "[50, 50]",
+     "required": false
+    },
+    {
+     "name": "min",
+     "def": "12",
+     "required": false
+    },
+    {
+     "name": "onResize",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Two panes with a draggable divider. Set direction to vertical for stacked panes."
+  },
+  {
+   "name": "VirtualList",
+   "file": "layout.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "items",
+     "def": "[]",
+     "required": false
+    },
+    {
+     "name": "itemHeight",
+     "def": "28",
+     "required": false
+    },
+    {
+     "name": "height",
+     "def": "220",
+     "required": false
+    },
+    {
+     "name": "renderItem",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "overscan",
+     "def": "4",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Windowed list for long data sets. Pass items, itemHeight and renderItem."
   },
   {
    "name": "CrtScreen",
@@ -2329,6 +2865,40 @@
    ],
    "rest": false,
    "blurb": "Track picker that plays a preview."
+  },
+  {
+   "name": "Lightbox",
+   "file": "lightbox.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "open",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "src",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "alt",
+     "def": "'image'",
+     "required": false
+    },
+    {
+     "name": "onClose",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Full-screen image viewer with close on Escape."
   },
   {
    "name": "Playlist",
@@ -2510,6 +3080,121 @@
    ],
    "rest": false,
    "blurb": "Audio waveform with a progress fill you can click to seek."
+  },
+  {
+   "name": "FlipList",
+   "file": "motionx.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "items",
+     "def": "FLIP_ITEMS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "List with move up and down buttons."
+  },
+  {
+   "name": "MagneticButton",
+   "file": "motionx.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "strength",
+     "def": "0.35",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": true,
+   "blurb": "Button that pulls toward the pointer."
+  },
+  {
+   "name": "PullToRefresh",
+   "file": "pulltorefresh.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "onRefresh",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Pull down to trigger a refresh."
+  },
+  {
+   "name": "ScrollReveal",
+   "file": "motionx.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "threshold",
+     "def": "0.15",
+     "required": false
+    }
+   ],
+   "rest": false,
+   "blurb": "Fades in when scrolled into view."
+  },
+  {
+   "name": "TiltCard",
+   "file": "motionx.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "max",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Card that tilts toward the pointer."
   },
   {
    "name": "Abacus",
@@ -3218,6 +3903,40 @@
    "blurb": "Inline message bar with a tone, a title, text and an optional action."
   },
   {
+   "name": "BottomSheet",
+   "file": "bottomsheet.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "open",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "onClose",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "title",
+     "def": "'Details'",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "Panel that slides up from the bottom."
+  },
+  {
    "name": "ConfirmDialog",
    "file": "states.jsx",
    "group": "States",
@@ -3343,6 +4062,25 @@
    ],
    "rest": false,
    "blurb": "Placeholder with an icon, text and an action for empty lists."
+  },
+  {
+   "name": "NotificationCenter",
+   "file": "notifications.jsx",
+   "group": "States",
+   "props": [
+    {
+     "name": "items",
+     "def": "NOTIFS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": "List of notifications with unread count and dismiss."
   },
   {
    "name": "Popover",
@@ -4258,6 +4996,24 @@
    "blurb": "Sample candlestick values."
   },
   {
+   "name": "CODE_SAMPLE",
+   "file": "codeblock.jsx",
+   "group": "Dev tools",
+   "blurb": "Sample code for CodeBlock."
+  },
+  {
+   "name": "COLOR_SWATCHES",
+   "file": "colorpicker.jsx",
+   "group": "Forms",
+   "blurb": "Sample swatches for ColorPicker."
+  },
+  {
+   "name": "COMBO_OPTIONS",
+   "file": "combobox.jsx",
+   "group": "Forms",
+   "blurb": "Sample options for Combobox."
+  },
+  {
    "name": "COMMANDS",
    "file": "command.jsx",
    "group": "Data",
@@ -4348,10 +5104,22 @@
    "blurb": "Sample filter chips."
   },
   {
+   "name": "FLIP_ITEMS",
+   "file": "motionx.jsx",
+   "group": "Motion",
+   "blurb": "Sample items for FlipList."
+  },
+  {
    "name": "FONTS",
    "file": "typography.js",
    "group": "Theme",
    "blurb": "UI font stacks."
+  },
+  {
+   "name": "FUNNEL_STAGES",
+   "file": "funnelchart.jsx",
+   "group": "Charts",
+   "blurb": "Sample stages for FunnelChart."
   },
   {
    "name": "GRID_COLUMNS",
@@ -4396,6 +5164,24 @@
    "blurb": "Sample log lines."
   },
   {
+   "name": "MASONRY_ITEMS",
+   "file": "layout.jsx",
+   "group": "Layout",
+   "blurb": "Sample items for MasonryGrid."
+  },
+  {
+   "name": "MD_SAMPLE",
+   "file": "markdown.jsx",
+   "group": "Dev tools",
+   "blurb": "Sample markdown for Markdown."
+  },
+  {
+   "name": "MENTION_PEOPLE",
+   "file": "mention.jsx",
+   "group": "Forms",
+   "blurb": "Sample people for MentionInput."
+  },
+  {
    "name": "MIX_CHANNELS",
    "file": "daw.jsx",
    "group": "Studio",
@@ -4412,6 +5198,12 @@
    "file": "command.jsx",
    "group": "Data",
    "blurb": "Sidebar groups for NavTree."
+  },
+  {
+   "name": "NOTIFS",
+   "file": "notifications.jsx",
+   "group": "States",
+   "blurb": "Sample notifications for NotificationCenter."
   },
   {
    "name": "ORBIT_TAGS",
@@ -4436,6 +5228,18 @@
    "file": "boards.jsx",
    "group": "Boards",
    "blurb": "Sample cursors for Presence."
+  },
+  {
+   "name": "RADIAL_DATA",
+   "file": "radialchart.jsx",
+   "group": "Charts",
+   "blurb": "Sample data for RadialChart."
+  },
+  {
+   "name": "RANGE_DEFAULT",
+   "file": "rangeslider.jsx",
+   "group": "Forms",
+   "blurb": "Default range for RangeSlider."
   },
   {
    "name": "ROUTE_LINKS",
@@ -4502,6 +5306,12 @@
    "file": "datagrid.jsx",
    "group": "Data",
    "blurb": "Sample file tree for TreeView."
+  },
+  {
+   "name": "TREEMAP_DATA",
+   "file": "treemap.jsx",
+   "group": "Charts",
+   "blurb": "Sample data for Treemap."
   },
   {
    "name": "WORKSPACE_VIEWS",
@@ -4624,6 +5434,12 @@
    "file": "theme.jsx",
    "group": "Theme",
    "blurb": "Resolve palette and type settings into a flat object of CSS variables."
+  },
+  {
+   "name": "useClipboard",
+   "file": "clipboard.jsx",
+   "group": "Core",
+   "blurb": "Hook that copies text and reports success."
   },
   {
    "name": "useIndicator",
