@@ -224,6 +224,12 @@ import {
   ColorWheel,
   Gantt,
   GANTT_TASKS,
+  GlitchText,
+  GLITCH_TEXT,
+  NeonText,
+  NEON_TEXT,
+  BounceBall,
+  HoverReveal,
 } from './lib/index.js'
 import {
   Plus,
@@ -584,7 +590,11 @@ function Demo() {
             ['78', 'Chatin', 'chatin'],
             ['79', 'Colorwh', 'colorwh'],
             ['80', 'Gantt', 'gantt'],
-            ['81', 'Docs', 'docs'],
+            ['82', 'Glitch', 'glitch'],
+            ['83', 'Neon', 'neon'],
+            ['84', 'Bounce', 'bounce'],
+            ['85', 'Hoverrev', 'hoverrev'],
+            ['86', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -3209,8 +3219,64 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="glitch"
+          index="82"
+          title="Glitch"
+          note="Glitching text."
+        >
+          <Card className="span3">
+            <CardHead title="Glitch text" />
+            <CardBody>
+              <GlitchText text={GLITCH_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="neon"
+          index="83"
+          title="Neon"
+          note="Neon glowing text."
+        >
+          <Card className="span3">
+            <CardHead title="Neon text" />
+            <CardBody>
+              <NeonText text={NEON_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="bounce"
+          index="84"
+          title="Bounce"
+          note="A bouncing ball."
+        >
+          <Card className="span2">
+            <CardHead title="Bounce ball" />
+            <CardBody>
+              <BounceBall />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="hoverrev"
+          index="85"
+          title="Hoverrev"
+          note="Content revealed on hover."
+        >
+          <Card className="span3">
+            <CardHead title="Hover reveal" />
+            <CardBody>
+              <HoverReveal />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="81"
+          index="86"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

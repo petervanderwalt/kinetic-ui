@@ -13155,3 +13155,101 @@ textarea.k-input {
   border-radius: 3px;
   opacity: 0.8;
 }
+
+/* ---------- glitch ---------- */
+.k-glitch {
+  position: relative;
+  font-size: var(--k-fs-lg);
+  font-weight: 700;
+  color: var(--k-ink);
+}
+.k-glitch::before,
+.k-glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  color: var(--k-accent);
+  clip-path: inset(0 0 0 0);
+}
+.k-glitch::before {
+  animation: k-glitch-1 2.5s infinite linear alternate-reverse;
+  color: var(--k-danger);
+  text-shadow: -1px 0 var(--k-accent);
+}
+.k-glitch::after {
+  animation: k-glitch-2 2s infinite linear alternate-reverse;
+  color: var(--k-accent);
+  text-shadow: 1px 0 var(--k-danger);
+}
+@keyframes k-glitch-1 {
+  0%, 90% { clip-path: inset(0 0 0 0); transform: translate(0); }
+  92% { clip-path: inset(20% 0 60% 0); transform: translate(-2px, 1px); }
+  94% { clip-path: inset(60% 0 10% 0); transform: translate(2px, -1px); }
+  96% { clip-path: inset(40% 0 40% 0); transform: translate(-1px, 2px); }
+  100% { clip-path: inset(0 0 0 0); transform: translate(0); }
+}
+@keyframes k-glitch-2 {
+  0%, 88% { clip-path: inset(0 0 0 0); transform: translate(0); }
+  90% { clip-path: inset(30% 0 50% 0); transform: translate(1px, -2px); }
+  93% { clip-path: inset(70% 0 5% 0); transform: translate(-2px, 1px); }
+  97% { clip-path: inset(10% 0 70% 0); transform: translate(2px, 2px); }
+  100% { clip-path: inset(0 0 0 0); transform: translate(0); }
+}
+
+/* ---------- neon ---------- */
+.k-neon {
+  font-size: var(--k-fs-lg);
+  font-weight: 700;
+  color: #fff;
+  text-shadow:
+    0 0 4px var(--k-accent),
+    0 0 12px var(--k-accent),
+    0 0 24px var(--k-accent);
+  animation: k-neon 1.8s ease-in-out infinite alternate;
+}
+@keyframes k-neon {
+  0% { opacity: 0.85; }
+  100% { opacity: 1; }
+}
+
+/* ---------- bounce ---------- */
+.k-bounce {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--k-accent);
+  animation: k-bounce 1s ease-in-out infinite;
+  margin: 0 auto;
+}
+@keyframes k-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+/* ---------- hover reveal ---------- */
+.k-hoverreveal {
+  position: relative;
+  display: inline-block;
+  padding: 8px 12px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: default;
+  overflow: hidden;
+}
+.k-hoverreveal__content {
+  display: block;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 300ms var(--k-ease), opacity 300ms var(--k-ease);
+  opacity: 0;
+  font-size: var(--k-fs-sm);
+  color: var(--k-ink-soft);
+}
+.k-hoverreveal:hover .k-hoverreveal__content {
+  max-height: 40px;
+  opacity: 1;
+}

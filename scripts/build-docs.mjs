@@ -99,6 +99,10 @@ const GROUPS = {
   'chatinput.jsx': 'Chat',
   'colorwheel.jsx': 'Widgets',
   'gantt.jsx': 'Charts',
+  'glitch.jsx': 'Motion',
+  'neon.jsx': 'Motion',
+  'bounce.jsx': 'Motion',
+  'hoverreveal.jsx': 'Motion',
 }
 
 let notes = {}

@@ -3296,6 +3296,20 @@
    "blurb": ""
   },
   {
+   "name": "BounceBall",
+   "file": "bounce.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "ConfettiBurst",
    "file": "confetti.jsx",
    "group": "Motion",
@@ -3415,6 +3429,25 @@
    "blurb": "List with move up and down buttons."
   },
   {
+   "name": "GlitchText",
+   "file": "glitch.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "GLITCH_TEXT",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "GradientText",
    "file": "gradienttext.jsx",
    "group": "Motion",
@@ -3422,6 +3455,30 @@
     {
      "name": "text",
      "def": "GRADIENT_TEXT",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "HoverReveal",
+   "file": "hoverreveal.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "label",
+     "def": "'Hover me'",
+     "required": false
+    },
+    {
+     "name": "content",
+     "def": "'Revealed content'",
      "required": false
     },
     {
@@ -3500,6 +3557,25 @@
    "file": "morph.jsx",
    "group": "Motion",
    "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "NeonText",
+   "file": "neon.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "NEON_TEXT",
+     "required": false
+    },
     {
      "name": "className",
      "def": "",
@@ -5813,6 +5889,12 @@
    "blurb": ""
   },
   {
+   "name": "GLITCH_TEXT",
+   "file": "glitch.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "GRADIENT_TEXT",
    "file": "gradienttext.jsx",
    "group": "Motion",
@@ -5901,6 +5983,12 @@
    "file": "command.jsx",
    "group": "Data",
    "blurb": "Sidebar groups for NavTree."
+  },
+  {
+   "name": "NEON_TEXT",
+   "file": "neon.jsx",
+   "group": "Motion",
+   "blurb": ""
   },
   {
    "name": "NOTIFS",
