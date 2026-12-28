@@ -2711,11 +2711,5 @@ setSound(false)           // mute everything`}</pre>
 }
 
 export default function App() {
-  return (
-    <div className="k-scope">
-      <ThemeProvider defaultPalette="indigo">
-        <div>HELLO TEST</div>
-      </ThemeProvider>
-    </div>
-  )
+  return <div>HELLO TEST</div>
 }
