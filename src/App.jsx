@@ -491,7 +491,6 @@ function Demo() {
             ['31', 'Tour', 'tour'],
             ['32', 'Feel', 'feel'],
             ['33', 'Brand', 'brand'],
-            ['34', 'Docs', 'docs'],
             ['35', 'Layout', 'layout'],
             ['36', 'Fields+', 'fields2'],
             ['37', 'Charts+', 'charts2'],
@@ -501,6 +500,7 @@ function Demo() {
             ['41', 'Util', 'util'],
             ['42', 'A11y', 'a11y'],
             ['43', 'Ribbon', 'ribbon'],
+            ['44', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2334,17 +2334,6 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
-          id="docs"
-          index="34"
-          title="Docs"
-          note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
-        >
-          <div className="span6">
-            <DocsPage />
-          </div>
-        </Section>
-
-        <Section
           id="layout"
           index="35"
           title="Layout"
@@ -2671,6 +2660,17 @@ setSound(false)           // mute everything`}</pre>
               <RibbonMenu tabs={RIBBON_TABS} />
             </CardBody>
           </Card>
+        </Section>
+
+        <Section
+          id="docs"
+          index="44"
+          title="Docs"
+          note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
+        >
+          <div className="span6">
+            <DocsPage />
+          </div>
         </Section>
 
         <footer className="foot">
