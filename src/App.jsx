@@ -230,6 +230,17 @@ import {
   NEON_TEXT,
   BounceBall,
   HoverReveal,
+  Navbar,
+  NAV_LINKS,
+  Footer,
+  FOOTER_COLS,
+  Cart,
+  CART_ITEMS,
+  Carousel3D,
+  CAROUSEL_ITEMS,
+  Kaleidoscope,
+  FractalTree,
+  AudioBars,
 } from './lib/index.js'
 import {
   Plus,
@@ -594,7 +605,14 @@ function Demo() {
             ['83', 'Neon', 'neon'],
             ['84', 'Bounce', 'bounce'],
             ['85', 'Hoverrev', 'hoverrev'],
-            ['86', 'Docs', 'docs'],
+            ['87', 'Navbar', 'navbar'],
+            ['88', 'Footer', 'footer'],
+            ['89', 'Cart', 'cart'],
+            ['90', 'Carousel', 'carousel'],
+            ['91', 'Kaleido', 'kaleido'],
+            ['92', 'Fractal', 'fractal'],
+            ['93', 'Audiobars', 'audiobars'],
+            ['94', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -3275,8 +3293,106 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="navbar"
+          index="87"
+          title="Navbar"
+          note="A top navigation bar."
+        >
+          <Card className="span6">
+            <CardHead title="Navbar" />
+            <CardBody>
+              <Navbar />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="footer"
+          index="88"
+          title="Footer"
+          note="A footer with columns."
+        >
+          <Card className="span6">
+            <CardHead title="Footer" />
+            <CardBody>
+              <Footer />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="cart"
+          index="89"
+          title="Cart"
+          note="A shopping basket."
+        >
+          <Card className="span3">
+            <CardHead title="Cart" />
+            <CardBody>
+              <Cart />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="carousel"
+          index="90"
+          title="Carousel"
+          note="A 3D carousel."
+        >
+          <Card className="span6">
+            <CardHead title="Carousel 3D" />
+            <CardBody>
+              <Carousel3D />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="kaleido"
+          index="91"
+          title="Kaleido"
+          note="A kaleidoscope canvas."
+        >
+          <Card className="span6">
+            <CardHead title="Kaleidoscope" />
+            <CardBody>
+              <Kaleidoscope />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="fractal"
+          index="92"
+          title="Fractal"
+          note="A fractal tree."
+        >
+          <Card className="span6">
+            <CardHead title="Fractal tree" />
+            <CardBody>
+              <FractalTree />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="audiobars"
+          index="93"
+          title="Audiobars"
+          note="Animated equalizer bars."
+        >
+          <Card className="span6">
+            <CardHead title="Audio bars" />
+            <CardBody>
+              <AudioBars />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="86"
+          index="94"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

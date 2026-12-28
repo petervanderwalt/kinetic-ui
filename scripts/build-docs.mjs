@@ -103,6 +103,13 @@ const GROUPS = {
   'neon.jsx': 'Motion',
   'bounce.jsx': 'Motion',
   'hoverreveal.jsx': 'Motion',
+  'navbar.jsx': 'Core',
+  'footer.jsx': 'Core',
+  'cart.jsx': 'Widgets',
+  'carousel3d.jsx': 'Motion',
+  'kaleidoscope.jsx': 'Canvas',
+  'fractaltree.jsx': 'Canvas',
+  'audiobars.jsx': 'Media',
 }
 
 let notes = {}

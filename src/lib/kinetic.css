@@ -13253,3 +13253,148 @@ textarea.k-input {
   max-height: 40px;
   opacity: 1;
 }
+
+/* ---------- navbar ---------- */
+.k-navbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 12px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface);
+}
+.k-navbar__brand { font-weight: 700; font-size: var(--k-fs); }
+.k-navbar__links { display: flex; gap: 12px; flex: 1; }
+.k-navbar__link { font-size: var(--k-fs-sm); color: var(--k-ink-soft); text-decoration: none; }
+.k-navbar__link:hover { color: var(--k-accent); }
+.k-navbar__cta {
+  padding: 6px 12px;
+  border: none;
+  border-radius: var(--k-r);
+  background: var(--k-accent);
+  color: var(--k-on-accent);
+  font-size: var(--k-fs-sm);
+  cursor: pointer;
+}
+
+/* ---------- footer ---------- */
+.k-footer {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.k-footer__cols { display: flex; gap: 24px; flex-wrap: wrap; }
+.k-footer__col { display: flex; flex-direction: column; gap: 4px; }
+.k-footer__title { font-size: var(--k-fs-xs); font-weight: 600; color: var(--k-ink-faint); text-transform: uppercase; letter-spacing: 0.08em; }
+.k-footer__link { font-size: var(--k-fs-sm); color: var(--k-ink-soft); text-decoration: none; }
+.k-footer__link:hover { color: var(--k-accent); }
+.k-footer__copy { font-size: var(--k-fs-xs); color: var(--k-ink-faint); }
+
+/* ---------- cart ---------- */
+.k-cart {
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 220px;
+}
+.k-cart__head { font-weight: 600; font-size: var(--k-fs); }
+.k-cart__items { display: flex; flex-direction: column; gap: 4px; }
+.k-cart__item { display: flex; justify-content: space-between; align-items: center; font-size: var(--k-fs-sm); }
+.k-cart__item button { background: none; border: none; cursor: pointer; color: var(--k-ink-faint); }
+.k-cart__total { font-weight: 600; font-size: var(--k-fs-sm); border-top: 1px solid var(--k-line); padding-top: 6px; }
+.k-cart__checkout {
+  padding: 6px 10px;
+  border: none;
+  border-radius: var(--k-r);
+  background: var(--k-accent);
+  color: var(--k-on-accent);
+  font-size: var(--k-fs-sm);
+  cursor: pointer;
+}
+
+/* ---------- carousel3d ---------- */
+.k-carousel3d {
+  perspective: 900px;
+  width: 220px;
+  height: 140px;
+  margin: 0 auto;
+  position: relative;
+}
+.k-carousel3d__stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 500ms var(--k-spring);
+  transform: rotateY(calc(var(--i) * -90deg));
+}
+.k-carousel3d__card {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface);
+  font-size: var(--k-fs);
+  transform: rotateY(calc(var(--idx) * 90deg)) translateZ(110px);
+  backface-visibility: hidden;
+}
+.k-carousel3d__controls { display: flex; gap: 8px; justify-content: center; margin-top: 8px; }
+.k-carousel3d__controls button {
+  padding: 4px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: pointer;
+  font-size: var(--k-fs-sm);
+}
+
+/* ---------- kaleidoscope ---------- */
+.k-kaleido {
+  width: 100%;
+  height: 180px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: #0a0a0e;
+  display: block;
+}
+
+/* ---------- fractal ---------- */
+.k-fractal {
+  width: 100%;
+  height: 180px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  display: block;
+}
+
+/* ---------- audiobars ---------- */
+.k-audiobars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 60px;
+}
+.k-audiobars span {
+  flex: 1;
+  background: var(--k-accent);
+  border-radius: 2px 2px 0 0;
+  animation: k-audiobar 1s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.06s);
+  height: 40%;
+}
+@keyframes k-audiobar {
+  0%, 100% { height: 20%; }
+  50% { height: 100%; }
+}

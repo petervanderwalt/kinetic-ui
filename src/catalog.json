@@ -130,6 +130,34 @@
    "blurb": "Vertical rail of drawing tools: select, rectangle, ellipse, line, pen, text and hand."
   },
   {
+   "name": "FractalTree",
+   "file": "fractaltree.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "Kaleidoscope",
+   "file": "kaleidoscope.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "LayerStack",
    "file": "canvas3d.jsx",
    "group": "Canvas",
@@ -1356,6 +1384,25 @@
    "blurb": "Keeps Tab focus inside its children."
   },
   {
+   "name": "Footer",
+   "file": "footer.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "columns",
+     "def": "FOOTER_COLS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "FullscreenToggle",
    "file": "fullscreen.jsx",
    "group": "Core",
@@ -1517,6 +1564,25 @@
    ],
    "rest": false,
    "blurb": "Button that opens a menu of items."
+  },
+  {
+   "name": "Navbar",
+   "file": "navbar.jsx",
+   "group": "Core",
+   "props": [
+    {
+     "name": "links",
+     "def": "NAV_LINKS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "Progress",
@@ -2957,6 +3023,25 @@
    "blurb": "Windowed list for long data sets. Pass items, itemHeight and renderItem."
   },
   {
+   "name": "AudioBars",
+   "file": "audiobars.jsx",
+   "group": "Media",
+   "props": [
+    {
+     "name": "count",
+     "def": "16",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "CrtScreen",
    "file": "media.jsx",
    "group": "Media",
@@ -3300,6 +3385,25 @@
    "file": "bounce.jsx",
    "group": "Motion",
    "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "Carousel3D",
+   "file": "carousel3d.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "items",
+     "def": "CAROUSEL_ITEMS",
+     "required": false
+    },
     {
      "name": "className",
      "def": "",
@@ -5427,6 +5531,25 @@
    "blurb": "Big icon button tile with a label, a hint and a shortcut key."
   },
   {
+   "name": "Cart",
+   "file": "cart.jsx",
+   "group": "Widgets",
+   "props": [
+    {
+     "name": "items",
+     "def": "CART_ITEMS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "ColorWheel",
    "file": "colorwheel.jsx",
    "group": "Widgets",
@@ -5733,6 +5856,18 @@
    "blurb": "Sample candlestick values."
   },
   {
+   "name": "CAROUSEL_ITEMS",
+   "file": "carousel3d.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
+   "name": "CART_ITEMS",
+   "file": "cart.jsx",
+   "group": "Widgets",
+   "blurb": ""
+  },
+  {
    "name": "CODE_SAMPLE",
    "file": "codeblock.jsx",
    "group": "Dev tools",
@@ -5877,6 +6012,12 @@
    "blurb": "UI font stacks."
   },
   {
+   "name": "FOOTER_COLS",
+   "file": "footer.jsx",
+   "group": "Core",
+   "blurb": ""
+  },
+  {
    "name": "FUNNEL_STAGES",
    "file": "funnelchart.jsx",
    "group": "Charts",
@@ -5983,6 +6124,12 @@
    "file": "command.jsx",
    "group": "Data",
    "blurb": "Sidebar groups for NavTree."
+  },
+  {
+   "name": "NAV_LINKS",
+   "file": "navbar.jsx",
+   "group": "Core",
+   "blurb": ""
   },
   {
    "name": "NEON_TEXT",
