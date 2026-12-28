@@ -254,6 +254,8 @@
   "NOTIFS": "Sample notifications for NotificationCenter.",
   "FLIP_ITEMS": "Sample items for FlipList.",
   "CODE_SAMPLE": "Sample code for CodeBlock.",
-  "MD_SAMPLE": "Sample markdown for Markdown."
+  "MD_SAMPLE": "Sample markdown for Markdown.",
+  "RibbonMenu": "MetroUI-style ribbon menu with tabs, groups and buttons.",
+  "RIBBON_TABS": "Sample tabs for RibbonMenu."
 }
 

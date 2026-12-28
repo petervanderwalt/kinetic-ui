@@ -171,6 +171,8 @@ import {
   FocusTrap,
   LiveRegion,
   SkipLink,
+  RibbonMenu,
+  RIBBON_TABS,
 } from './lib/index.js'
 import {
   Plus,
@@ -498,6 +500,7 @@ function Demo() {
             ['40', 'Content', 'content'],
             ['41', 'Util', 'util'],
             ['42', 'A11y', 'a11y'],
+            ['43', 'Ribbon', 'ribbon'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2652,6 +2655,20 @@ setSound(false)           // mute everything`}</pre>
             <CardBody>
               <SkipLink href="#layout" />
               <span className="muted">It shows only when it gets keyboard focus.</span>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="ribbon"
+          index="43"
+          title="Ribbon"
+          note="MetroUI-style ribbon menu with tabs, groups and buttons."
+        >
+          <Card className="span2">
+            <CardHead title="Ribbon menu" right={<Badge>tabs</Badge>} />
+            <CardBody>
+              <RibbonMenu tabs={RIBBON_TABS} />
             </CardBody>
           </Card>
         </Section>

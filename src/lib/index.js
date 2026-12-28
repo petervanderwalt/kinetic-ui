@@ -183,6 +183,7 @@ export {
 } from './workspace.jsx'
 export { cx, glowHandlers, useIndicator } from './motion.js'
 export { SplitPane, VirtualList, MasonryGrid, MASONRY_ITEMS } from './layout.jsx'
+export { RibbonMenu, RIBBON_TABS } from './ribbonmenu.jsx'
 export { Combobox, COMBO_OPTIONS } from './combobox.jsx'
 export { ColorPicker, COLOR_SWATCHES } from './colorpicker.jsx'
 export { RangeSlider, RANGE_DEFAULT } from './rangeslider.jsx'

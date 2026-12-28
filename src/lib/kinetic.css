@@ -12425,3 +12425,36 @@ textarea.k-input {
 .k-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 .k-skip { position: absolute; left: -9999px; top: 0; padding: 6px 10px; background: var(--k-accent); color: #fff; z-index: 1000; }
 .k-skip:focus { left: 0; }
+
+/* RibbonMenu */
+.k-ribbon { border: 1px solid var(--k-line); border-radius: 6px; background: var(--k-surface); overflow: hidden; }
+.k-ribbon__tabs { display: flex; gap: 2px; padding: 4px 6px 0; background: var(--k-line-soft, rgba(0,0,0,0.04)); border-bottom: 1px solid var(--k-line); flex-wrap: wrap; }
+.k-ribbon__tab { padding: 4px 10px; border: none; background: transparent; cursor: pointer; font-size: var(--k-fs); color: var(--k-ink); border-radius: 4px 4px 0 0; }
+.k-ribbon__tab.is-active { background: var(--k-surface); font-weight: 600; box-shadow: 0 -1px 0 var(--k-accent) inset; }
+.k-ribbon__tab.is-static { background: var(--k-accent); color: #fff; }
+.k-ribbon__tab.is-disabled { opacity: 0.4; cursor: not-allowed; }
+.k-ribbon__content { display: flex; gap: 12px; padding: 8px; flex-wrap: wrap; align-items: stretch; min-height: 72px; }
+.k-ribbon__group { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0 8px; border-right: 1px solid var(--k-line); }
+.k-ribbon__group:last-child { border-right: none; }
+.k-ribbon__items { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+.k-ribbon__items--toggle .k-ribbon__btn { min-width: 28px; }
+.k-ribbon__grouptitle { font-size: 10px; color: var(--k-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.k-ribbon__btnwrap { position: relative; }
+.k-ribbon__btn { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 4px 8px; border: 1px solid transparent; border-radius: 4px; background: transparent; cursor: pointer; font-size: 11px; color: var(--k-ink); min-width: 48px; }
+.k-ribbon__btn:hover { background: var(--k-line-soft, rgba(0,0,0,0.06)); }
+.k-ribbon__btn.is-checked { background: var(--k-accent-soft, rgba(0,0,0,0.1)); border-color: var(--k-accent); }
+.k-ribbon__btn.is-disabled { opacity: 0.4; cursor: not-allowed; }
+.k-ribbon__btn--icon { min-width: 28px; }
+.k-ribbon__btn--tool { min-width: 24px; padding: 2px 4px; }
+.k-ribbon__btn--drop { }
+.k-ribbon__icon { font-size: 16px; line-height: 1; }
+.k-ribbon__caption { font-size: 10px; }
+.k-ribbon__caret { font-size: 9px; margin-left: 2px; }
+.k-ribbon__split { display: inline-flex; position: relative; }
+.k-ribbon__btn--main { border-radius: 4px 0 0 4px; }
+.k-ribbon__btn--split { border-radius: 0 4px 4px 0; min-width: 16px; padding: 4px 2px; border-left: 1px solid var(--k-line); }
+.k-ribbon__dropdown { position: absolute; top: 100%; left: 0; z-index: 50; background: var(--k-surface); border: 1px solid var(--k-line); border-radius: 4px; padding: 4px 0; min-width: 140px; list-style: none; margin: 2px 0 0; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.k-ribbon__dropitem { display: flex; align-items: center; gap: 6px; width: 100%; padding: 4px 10px; border: none; background: transparent; cursor: pointer; font-size: var(--k-fs); color: var(--k-ink); text-align: left; }
+.k-ribbon__dropitem:hover { background: var(--k-line-soft, rgba(0,0,0,0.06)); }
+.k-ribbon__check { color: var(--k-accent); font-size: 11px; }
+.k-ribbon__empty { color: var(--k-muted); font-size: var(--k-fs); padding: 8px; }

@@ -65,6 +65,7 @@ const GROUPS = {
   'fullscreen.jsx': 'Core',
   'printview.jsx': 'Dev tools',
   'a11y.jsx': 'Core',
+  'ribbonmenu.jsx': 'Core',
 }
 
 let notes = {}
