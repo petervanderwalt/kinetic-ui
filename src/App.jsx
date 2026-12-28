@@ -191,6 +191,17 @@ import {
   WaveText,
   WAVE_TEXT,
   ProgressRing,
+  TextReveal,
+  REVEAL_TEXT,
+  Marquee,
+  MARQUEE_ITEMS,
+  FlipCard3D,
+  ParticleField,
+  Aurora,
+  CursorTrail,
+  ElasticToggle,
+  DragList,
+  DRAG_ITEMS,
 } from './lib/index.js'
 import {
   Plus,
@@ -529,7 +540,15 @@ function Demo() {
             ['53', 'Morph', 'morph'],
             ['54', 'Wave', 'wave'],
             ['55', 'Ring', 'ring'],
-            ['56', 'Docs', 'docs'],
+            ['57', 'Reveal', 'reveal'],
+            ['58', 'Marquee', 'marquee'],
+            ['59', 'Flip3D', 'flip3d'],
+            ['60', 'Particles', 'particles'],
+            ['61', 'Aurora', 'aurora'],
+            ['62', 'Trail', 'trail'],
+            ['63', 'Elastic', 'elastic'],
+            ['64', 'Draglist', 'draglist'],
+            ['65', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -2846,8 +2865,120 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="reveal"
+          index="57"
+          title="Reveal"
+          note="Words reveal as they enter view."
+        >
+          <Card className="span6">
+            <CardHead title="Text reveal" />
+            <CardBody>
+              <TextReveal text={REVEAL_TEXT} />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="marquee"
+          index="58"
+          title="Marquee"
+          note="An endless scrolling strip."
+        >
+          <Card className="span6">
+            <CardHead title="Marquee" />
+            <CardBody>
+              <Marquee />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="flip3d"
+          index="59"
+          title="Flip3D"
+          note="Hover to flip the card."
+        >
+          <Card className="span2">
+            <CardHead title="Flip card" />
+            <CardBody>
+              <FlipCard3D front="Front" back="Back" />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="particles"
+          index="60"
+          title="Particles"
+          note="A field of drifting dots."
+        >
+          <Card className="span6">
+            <CardHead title="Particle field" />
+            <CardBody>
+              <ParticleField />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="aurora"
+          index="61"
+          title="Aurora"
+          note="An animated gradient backdrop."
+        >
+          <Card className="span6">
+            <CardHead title="Aurora" />
+            <CardBody>
+              <Aurora />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="trail"
+          index="62"
+          title="Trail"
+          note="Dots trail the cursor."
+        >
+          <Card className="span6">
+            <CardHead title="Cursor trail" />
+            <CardBody>
+              <CursorTrail />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="elastic"
+          index="63"
+          title="Elastic"
+          note="A toggle with spring."
+        >
+          <Card className="span2">
+            <CardHead title="Elastic toggle" />
+            <CardBody>
+              <ElasticToggle />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="draglist"
+          index="64"
+          title="Draglist"
+          note="Drag to reorder."
+        >
+          <Card className="span3">
+            <CardHead title="Drag list" />
+            <CardBody>
+              <DragList />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="56"
+          index="65"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

@@ -77,6 +77,14 @@ const GROUPS = {
   'morph.jsx': 'Motion',
   'wave.jsx': 'Motion',
   'progressring.jsx': 'Widgets',
+  'textreveal.jsx': 'Motion',
+  'marquee.jsx': 'Motion',
+  'flipcard3d.jsx': 'Motion',
+  'particlefield.jsx': 'Canvas',
+  'aurora.jsx': 'Motion',
+  'trail.jsx': 'Motion',
+  'elastic.jsx': 'Motion',
+  'draglist.jsx': 'Motion',
 }
 
 let notes = {}

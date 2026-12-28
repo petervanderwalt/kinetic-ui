@@ -198,6 +198,25 @@
    "blurb": "Swatches for fill and stroke color with an active marker."
   },
   {
+   "name": "ParticleField",
+   "file": "particlefield.jsx",
+   "group": "Canvas",
+   "props": [
+    {
+     "name": "count",
+     "def": "60",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "Ruler",
    "file": "draw.jsx",
    "group": "Canvas",
@@ -3173,6 +3192,20 @@
    "blurb": "Audio waveform with a progress fill you can click to seek."
   },
   {
+   "name": "Aurora",
+   "file": "aurora.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "ConfettiBurst",
    "file": "confetti.jsx",
    "group": "Motion",
@@ -3185,6 +3218,82 @@
     {
      "name": "count",
      "def": "32",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "CursorTrail",
+   "file": "trail.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "count",
+     "def": "12",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "DragList",
+   "file": "draglist.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "items",
+     "def": "DRAG_ITEMS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "ElasticToggle",
+   "file": "elastic.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "FlipCard3D",
+   "file": "flipcard3d.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "front",
+     "def": "'Front'",
+     "required": false
+    },
+    {
+     "name": "back",
+     "def": "'Back'",
      "required": false
     },
     {
@@ -3238,6 +3347,25 @@
    ],
    "rest": true,
    "blurb": "Button that pulls toward the pointer."
+  },
+  {
+   "name": "Marquee",
+   "file": "marquee.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "items",
+     "def": "MARQUEE_ITEMS",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "MorphShape",
@@ -3363,6 +3491,25 @@
    "file": "springbox.jsx",
    "group": "Motion",
    "props": [
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "TextReveal",
+   "file": "textreveal.jsx",
+   "group": "Motion",
+   "props": [
+    {
+     "name": "text",
+     "def": "REVEAL_TEXT",
+     "required": false
+    },
     {
      "name": "className",
      "def": "",
@@ -5323,6 +5470,12 @@
    "blurb": "Sample donut slices."
   },
   {
+   "name": "DRAG_ITEMS",
+   "file": "draglist.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "DRAW_PALETTE",
    "file": "draw.jsx",
    "group": "Canvas",
@@ -5419,6 +5572,12 @@
    "blurb": "Sample log lines."
   },
   {
+   "name": "MARQUEE_ITEMS",
+   "file": "marquee.jsx",
+   "group": "Motion",
+   "blurb": ""
+  },
+  {
    "name": "MASONRY_ITEMS",
    "file": "layout.jsx",
    "group": "Layout",
@@ -5501,6 +5660,12 @@
    "file": "rangeslider.jsx",
    "group": "Forms",
    "blurb": "Default range for RangeSlider."
+  },
+  {
+   "name": "REVEAL_TEXT",
+   "file": "textreveal.jsx",
+   "group": "Motion",
+   "blurb": ""
   },
   {
    "name": "RIBBON_TABS",

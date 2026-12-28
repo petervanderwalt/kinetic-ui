@@ -12648,3 +12648,168 @@ textarea.k-input {
   font-size: var(--k-fs);
   font-weight: 600;
 }
+
+/* ---------- text reveal ---------- */
+.k-revealtext {
+  display: inline-block;
+  font-size: var(--k-fs-lg);
+  font-weight: 600;
+}
+.k-revealtext__word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(8px);
+  clip-path: inset(0 0 100% 0);
+  transition: opacity 400ms var(--k-ease), transform 400ms var(--k-ease), clip-path 400ms var(--k-ease);
+  transition-delay: calc(var(--i) * 60ms);
+}
+.k-revealtext[data-shown] .k-revealtext__word {
+  opacity: 1;
+  transform: translateY(0);
+  clip-path: inset(0 0 0 0);
+}
+
+/* ---------- marquee ---------- */
+.k-marquee {
+  overflow: hidden;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  padding: 10px 0;
+}
+.k-marquee__track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  animation: k-marquee 12s linear infinite;
+  font-size: var(--k-fs-sm);
+  color: var(--k-ink-soft);
+}
+.k-marquee__track span { white-space: nowrap; }
+@keyframes k-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ---------- flip3d ---------- */
+.k-flip3d {
+  perspective: 800px;
+  width: 120px;
+  height: 80px;
+}
+.k-flip3d__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 500ms var(--k-spring);
+  transform-style: preserve-3d;
+}
+.k-flip3d:hover .k-flip3d__inner { transform: rotateY(180deg); }
+.k-flip3d__face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  backface-visibility: hidden;
+  background: var(--k-surface);
+  font-size: var(--k-fs-sm);
+}
+.k-flip3d__back {
+  transform: rotateY(180deg);
+  background: var(--k-accent-soft);
+  color: var(--k-accent-deep);
+}
+
+/* ---------- particles ---------- */
+.k-particles {
+  width: 100%;
+  height: 160px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r-lg);
+  background: var(--k-surface-2);
+  display: block;
+}
+
+/* ---------- aurora ---------- */
+.k-aurora {
+  height: 160px;
+  border-radius: var(--k-r-lg);
+  background:
+    radial-gradient(ellipse at 20% 40%, color-mix(in srgb, var(--k-accent) 35%, transparent), transparent 60%),
+    radial-gradient(ellipse at 80% 60%, color-mix(in srgb, var(--k-lime) 30%, transparent), transparent 60%),
+    var(--k-surface-2);
+  animation: k-aurora 8s ease-in-out infinite alternate;
+  border: 1px solid var(--k-line);
+}
+@keyframes k-aurora {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(40deg); }
+}
+
+/* ---------- trail ---------- */
+.k-trail {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+.k-trail span {
+  position: fixed;
+  left: 0;
+  top: 0;
+  margin-left: -4px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: var(--k-accent);
+  transition: transform 60ms linear;
+  pointer-events: none;
+}
+
+/* ---------- elastic ---------- */
+.k-elastic {
+  width: 46px;
+  height: 26px;
+  border-radius: 13px;
+  border: 1px solid var(--k-line);
+  background: var(--k-surface-2);
+  position: relative;
+  cursor: pointer;
+  transition: background var(--k-mid) var(--k-ease);
+}
+.k-elastic[data-on] { background: var(--k-accent); }
+.k-elastic__knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--k-surface);
+  transition: transform 400ms var(--k-spring);
+  box-shadow: var(--k-shadow-1);
+}
+.k-elastic[data-on] .k-elastic__knob { transform: translateX(20px); }
+
+/* ---------- draglist ---------- */
+.k-draglist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.k-draglist li {
+  padding: 8px 12px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface);
+  cursor: grab;
+  transition: transform 120ms var(--k-ease), box-shadow 120ms var(--k-ease);
+}
+.k-draglist li.is-dragging {
+  opacity: 0.6;
+  transform: scale(1.02);
+}
