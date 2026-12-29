@@ -116,6 +116,11 @@ const GROUPS = {
   'circuitboard.jsx': 'Curious',
   'pipenetwork.jsx': 'Curious',
   'breadboard.jsx': 'Curious',
+  'stack.jsx': 'Layout',
+  'grid.jsx': 'Layout',
+  'container.jsx': 'Layout',
+  'divider.jsx': 'Layout',
+  'spacer.jsx': 'Layout',
 }
 
 let notes = {}

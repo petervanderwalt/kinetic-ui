@@ -13651,3 +13651,25 @@ textarea.k-input {
 .k-bread__hole[data-part='wire'] { background: var(--k-accent); border-radius: 1px; }
 .k-bread__hole[data-lit] { box-shadow: 0 0 6px 2px #ef4444; }
 .k-bread__hint { display: block; padding-top: 8px; font-size: var(--k-fs-xs); color: var(--k-ink-faint); }
+
+/* ---------- layout primitives ---------- */
+.k-stack { display: flex; flex-direction: column; gap: var(--gap, 8px); }
+.k-grid { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: var(--gap, 8px); }
+.k-container { width: 100%; margin: 0 auto; }
+.k-divider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-top: 1px solid var(--k-line);
+  padding-top: 8px;
+}
+.k-divider__label { font-size: var(--k-fs-xs); color: var(--k-ink-faint); text-transform: uppercase; letter-spacing: 0.08em; }
+.k-spacer { flex-shrink: 0; }
+.k-box {
+  padding: 8px 10px;
+  border: 1px solid var(--k-line);
+  border-radius: var(--k-r);
+  background: var(--k-surface-2);
+  font-size: var(--k-fs-sm);
+}

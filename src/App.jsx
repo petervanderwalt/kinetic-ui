@@ -250,6 +250,11 @@ import {
   CircuitBoard,
   PipeNetwork,
   Breadboard,
+  Stack,
+  Grid,
+  Container,
+  Divider,
+  Spacer,
 } from './lib/index.js'
 import {
   Plus,
@@ -627,7 +632,12 @@ function Demo() {
             ['98', 'Circuit', 'circuit'],
             ['99', 'Pipes', 'pipes'],
             ['100', 'Bread', 'bread'],
-            ['101', 'Docs', 'docs'],
+            ['102', 'Stack', 'stack'],
+            ['103', 'Grid', 'grid'],
+            ['104', 'Container', 'container'],
+            ['105', 'Divider', 'divider'],
+            ['106', 'Spacer', 'spacer'],
+            ['107', 'Docs', 'docs'],
           ].map(([num, name, id]) => (
             <a key={id} href={`#${id}`} className="railnav__link">
               <span className="railnav__num">{num}</span>
@@ -3490,8 +3500,95 @@ setSound(false)           // mute everything`}</pre>
         </Section>
 
         <Section
+          id="stack"
+          index="102"
+          title="Stack"
+          note="A vertical stack with gap."
+        >
+          <Card className="span3">
+            <CardHead title="Stack" />
+            <CardBody>
+              <Stack gap={8}>
+                <div className="k-box">One</div>
+                <div className="k-box">Two</div>
+                <div className="k-box">Three</div>
+              </Stack>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="grid"
+          index="103"
+          title="Grid"
+          note="A responsive grid."
+        >
+          <Card className="span6">
+            <CardHead title="Grid" />
+            <CardBody>
+              <Grid cols={3} gap={8}>
+                <div className="k-box">A</div>
+                <div className="k-box">B</div>
+                <div className="k-box">C</div>
+                <div className="k-box">D</div>
+                <div className="k-box">E</div>
+                <div className="k-box">F</div>
+              </Grid>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="container"
+          index="104"
+          title="Container"
+          note="A width-limited container."
+        >
+          <Card className="span6">
+            <CardHead title="Container" />
+            <CardBody>
+              <Container width={260}>
+                <div className="k-box">Content inside a 260px container.</div>
+              </Container>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="divider"
+          index="105"
+          title="Divider"
+          note="A divider with optional label."
+        >
+          <Card className="span6">
+            <CardHead title="Divider" />
+            <CardBody>
+              <Divider label="Section" />
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
+          id="spacer"
+          index="106"
+          title="Spacer"
+          note="A flexible spacer."
+        >
+          <Card className="span6">
+            <CardHead title="Spacer" />
+            <CardBody>
+              <div style={{ display: 'flex', alignItems: 'center' }}>
+                <span>Left</span>
+                <Spacer size={40} axis="horizontal" />
+                <span>Right</span>
+              </div>
+            </CardBody>
+          </Card>
+        </Section>
+
+        <Section
           id="docs"
-          index="101"
+          index="107"
           title="Docs"
           note="The reference for every export. Props and defaults come from the source signatures. Search by name or purpose, copy an import line, and run npm run docs after you change a part."
         >

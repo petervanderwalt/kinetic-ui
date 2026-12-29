@@ -3025,6 +3025,78 @@
    "blurb": ""
   },
   {
+   "name": "Container",
+   "file": "container.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "width",
+     "def": "320",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "Divider",
+   "file": "divider.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "label",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
+   "name": "Grid",
+   "file": "grid.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "cols",
+     "def": "3",
+     "required": false
+    },
+    {
+     "name": "gap",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
+  },
+  {
    "name": "MasonryGrid",
    "file": "layout.jsx",
    "group": "Layout",
@@ -3052,6 +3124,30 @@
    ],
    "rest": false,
    "blurb": "Masonry layout that balances columns by height."
+  },
+  {
+   "name": "Spacer",
+   "file": "spacer.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "size",
+     "def": "16",
+     "required": false
+    },
+    {
+     "name": "axis",
+     "def": "'vertical'",
+     "required": false
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "SplitPane",
@@ -3091,6 +3187,35 @@
    ],
    "rest": false,
    "blurb": "Two panes with a draggable divider. Set direction to vertical for stacked panes."
+  },
+  {
+   "name": "Stack",
+   "file": "stack.jsx",
+   "group": "Layout",
+   "props": [
+    {
+     "name": "gap",
+     "def": "8",
+     "required": false
+    },
+    {
+     "name": "align",
+     "def": "'stretch'",
+     "required": false
+    },
+    {
+     "name": "children",
+     "def": "",
+     "required": true
+    },
+    {
+     "name": "className",
+     "def": "",
+     "required": true
+    }
+   ],
+   "rest": false,
+   "blurb": ""
   },
   {
    "name": "VirtualList",
